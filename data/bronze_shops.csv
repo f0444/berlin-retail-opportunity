@@ -1,0 +1,2463 @@
+osm_id,shop_type,brand,district
+58489979,supermarket,Netto Marken-Discount,Mitte
+63253672,convenience,Späti Joe,Charlottenburg-Wilmersdorf
+79418658,supermarket,Ledo,Reinickendorf
+79422426,supermarket,Nahkauf,Reinickendorf
+79428988,supermarket,EDEKA,Reinickendorf
+79438509,supermarket,Nahkauf,Reinickendorf
+101003688,supermarket,Edeka,Charlottenburg-Wilmersdorf
+141469102,convenience,,Spandau
+151015050,supermarket,NORMA,Marzahn-Hellersdorf
+175685784,supermarket,Netto Marken-Discount,Reinickendorf
+245261389,supermarket,Aldi Nord,Mitte
+249675570,supermarket,Netto Marken-Discount,Marzahn-Hellersdorf
+251340008,supermarket,EDEKA,Treptow-Köpenick
+251595302,supermarket,Penny,Reinickendorf
+253616592,convenience,Mein Markt Pham,Friedrichshain-Kreuzberg
+253616655,supermarket,Edeka,Friedrichshain-Kreuzberg
+253999816,supermarket,Öz-Gida,Tempelhof-Schöneberg
+254862675,supermarket,EDEKA,Neukölln
+257704877,supermarket,Lidl,Spandau
+259835062,supermarket,Lidl,Spandau
+259855794,supermarket,Aldi Nord,Charlottenburg-Wilmersdorf
+261743904,supermarket,Rewe,Mitte
+262353263,supermarket,Kaufland,Treptow-Köpenick
+262355894,supermarket,Edeka,Friedrichshain-Kreuzberg
+264620848,supermarket,Rewe,Marzahn-Hellersdorf
+264645629,supermarket,Rewe,Charlottenburg-Wilmersdorf
+266629404,convenience,EDEKA,Marzahn-Hellersdorf
+268021255,supermarket,Rewe,Charlottenburg-Wilmersdorf
+268664135,supermarket,Lidl,Pankow
+268844516,supermarket,Edeka,Reinickendorf
+268845115,supermarket,Edeka,Reinickendorf
+269475044,convenience,Milchladen,Friedrichshain-Kreuzberg
+269478706,supermarket,Kaufland,Treptow-Köpenick
+269479009,supermarket,Edeka,Mitte
+270793632,supermarket,Aldi Nord,Treptow-Köpenick
+270814685,supermarket,Edeka,Steglitz-Zehlendorf
+270814692,supermarket,EDEKA,Steglitz-Zehlendorf
+271738194,supermarket,Edeka,Spandau
+272247519,supermarket,Penny,Neukölln
+272247672,supermarket,EDEKA,Neukölln
+273759099,supermarket,Netto Marken-Discount,Steglitz-Zehlendorf
+273765898,supermarket,Rewe,Charlottenburg-Wilmersdorf
+274864620,supermarket,REWE,Spandau
+276145759,supermarket,EDEKA,Treptow-Köpenick
+276191847,supermarket,Norma,Marzahn-Hellersdorf
+277681454,convenience,Bagdad Lebensmittel,Friedrichshain-Kreuzberg
+277837190,supermarket,EDEKA,Neukölln
+278124916,convenience,Drinks & more,Friedrichshain-Kreuzberg
+279224131,supermarket,Aldi Nord,Neukölln
+281426281,supermarket,Penny,Treptow-Köpenick
+282406641,convenience,Drink Oase,Friedrichshain-Kreuzberg
+283190905,supermarket,Lidl,Friedrichshain-Kreuzberg
+283443676,supermarket,Edeka,Mitte
+285071508,supermarket,Denns BioMarkt,Friedrichshain-Kreuzberg
+285079008,convenience,Hayal Späti,Friedrichshain-Kreuzberg
+286740930,supermarket,Edeka,Tempelhof-Schöneberg
+287297820,convenience,Midnight Shop,Pankow
+289359993,supermarket,Kaufland,Marzahn-Hellersdorf
+292092618,supermarket,Edeka,Lichtenberg
+293130845,supermarket,REWE,Steglitz-Zehlendorf
+293130996,supermarket,Aldi Nord,Steglitz-Zehlendorf
+293137288,supermarket,Rewe,Pankow
+293244992,supermarket,Edeka,Reinickendorf
+294036281,supermarket,Edeka,Reinickendorf
+297477471,supermarket,Netto Marken-Discount,Friedrichshain-Kreuzberg
+297803736,supermarket,Aldi Nord,Steglitz-Zehlendorf
+298811748,supermarket,Nahkauf,Steglitz-Zehlendorf
+300818499,supermarket,Penny,Tempelhof-Schöneberg
+301787391,supermarket,Lidl,Mitte
+301845927,supermarket,Lidl,Tempelhof-Schöneberg
+304367382,supermarket,REWE,Spandau
+304371509,supermarket,Rewe,Marzahn-Hellersdorf
+304897065,convenience,Nhat Long,Treptow-Köpenick
+308019560,supermarket,Rewe,Lichtenberg
+309150372,supermarket,Netto Marken-Discount,Steglitz-Zehlendorf
+310267641,convenience,Toylar Markt,Friedrichshain-Kreuzberg
+310377176,convenience,Mein Markt,Tempelhof-Schöneberg
+312820851,convenience,Spätkauf,Mitte
+313080918,supermarket,Edeka,Charlottenburg-Wilmersdorf
+313144196,supermarket,Rewe,Friedrichshain-Kreuzberg
+313188999,supermarket,HIT,Steglitz-Zehlendorf
+313874489,convenience,Asia Supermarket,Friedrichshain-Kreuzberg
+313874493,convenience,Eren,Friedrichshain-Kreuzberg
+314401614,convenience,Asia Lebensmittel,Friedrichshain-Kreuzberg
+314401618,convenience,Mini Markt 25,Friedrichshain-Kreuzberg
+314401620,convenience,Ja Dilo,Friedrichshain-Kreuzberg
+314401622,convenience,Euro-Asia Lebensmittel,Friedrichshain-Kreuzberg
+315775250,supermarket,Lidl,Pankow
+315801862,supermarket,Edeka,Tempelhof-Schöneberg
+316772479,supermarket,Edeka,Reinickendorf
+317732496,supermarket,Bio Company,Charlottenburg-Wilmersdorf
+317991364,supermarket,Edeka,Friedrichshain-Kreuzberg
+318349843,supermarket,Rewe,Pankow
+319211583,supermarket,Lidl,Friedrichshain-Kreuzberg
+319546170,supermarket,Rewe,Spandau
+320074857,supermarket,Lidl,Pankow
+322153511,convenience,Edeka,Mitte
+331347585,convenience,Nice 2 See U,Friedrichshain-Kreuzberg
+333434552,supermarket,Edeka,Neukölln
+333460025,supermarket,Bio Company,Friedrichshain-Kreuzberg
+336027358,supermarket,Kaufland,Pankow
+336608019,supermarket,Alnatura,Pankow
+347303768,supermarket,Rewe,Steglitz-Zehlendorf
+348000444,supermarket,Rewe,Mitte
+352905900,supermarket,Edeka,Tempelhof-Schöneberg
+352905928,supermarket,Aldi Nord,Tempelhof-Schöneberg
+358183697,supermarket,Rewe,Spandau
+359096354,supermarket,Rewe,Steglitz-Zehlendorf
+359754358,supermarket,Istanbul Supermarkt,Tempelhof-Schöneberg
+364048640,supermarket,Aldi Nord,Lichtenberg
+364135228,convenience,Orange,Neukölln
+364266085,supermarket,Edeka,Steglitz-Zehlendorf
+371151371,supermarket,Penny,Neukölln
+371817090,supermarket,Edeka,Mitte
+373861896,supermarket,Rewe,Pankow
+389081203,supermarket,Lidl,Treptow-Köpenick
+390384562,supermarket,Penny,Spandau
+390502682,supermarket,Rewe,Friedrichshain-Kreuzberg
+392352484,supermarket,Netto Marken-Discount,Treptow-Köpenick
+392683175,supermarket,Aldi Nord,Treptow-Köpenick
+392683176,supermarket,Rewe,Treptow-Köpenick
+395053992,supermarket,Rewe,Spandau
+410135899,supermarket,Alnatura,Neukölln
+410339501,supermarket,Penny,Charlottenburg-Wilmersdorf
+410506348,supermarket,Penny,Marzahn-Hellersdorf
+410749696,supermarket,Netto,Pankow
+411899540,convenience,All in One Shop,Mitte
+412196333,supermarket,Rewe,Treptow-Köpenick
+413275520,supermarket,Rewe,Treptow-Köpenick
+417018788,supermarket,EDEKA,Pankow
+417019740,supermarket,Edeka,Pankow
+417021873,supermarket,Edeka,Pankow
+417360249,supermarket,Netto Marken-Discount,Pankow
+418632158,supermarket,Edeka,Pankow
+418632161,supermarket,Edeka,Pankow
+419545765,supermarket,Lidl,Mitte
+419545767,supermarket,Baraka Supermarkt,Mitte
+420512359,convenience,Spätkauf am Atillaplatz,Tempelhof-Schöneberg
+423485548,supermarket,LPG BioMarkt,Friedrichshain-Kreuzberg
+427043045,supermarket,Punjab Supermarkt,Mitte
+427670051,convenience,Späti,Lichtenberg
+427670057,convenience,Sheran Späti + Hermes Paketshop,Lichtenberg
+427670062,convenience,Kiez-Shop,Lichtenberg
+428142582,supermarket,Penny,Mitte
+429729075,convenience,City-Kiosk,Tempelhof-Schöneberg
+430126697,convenience,Obst und Gemüse,Friedrichshain-Kreuzberg
+431655696,convenience,LPG,Friedrichshain-Kreuzberg
+434492758,convenience,Supermarkt Rose,Spandau
+437190622,supermarket,Netto Marken-Discount,Mitte
+438150623,convenience,Mini Markt,Lichtenberg
+438385035,supermarket,Netto,Charlottenburg-Wilmersdorf
+439506670,supermarket,Kraut & Rüben,Friedrichshain-Kreuzberg
+439771184,supermarket,Brandenburger Landwaren,Friedrichshain-Kreuzberg
+440805106,supermarket,Penny,Mitte
+440971671,convenience,Mini Market Alper,Mitte
+441513730,convenience,Hakim Gida,Neukölln
+441514942,supermarket,Lidl,Neukölln
+441531298,supermarket,Aldi Nord,Neukölln
+441734595,supermarket,Lidl,Neukölln
+441736480,supermarket,Baraka,Neukölln
+442390306,supermarket,Taste Hellas,Tempelhof-Schöneberg
+442392122,supermarket,Netto Marken-Discount,Tempelhof-Schöneberg
+442394340,supermarket,EDEKA,Tempelhof-Schöneberg
+442749323,convenience,Spät-Shop,Neukölln
+445821398,supermarket,NORMA,Neukölln
+447962689,supermarket,Rewe,Spandau
+448591011,supermarket,Norma,Pankow
+448594622,convenience,Späti am Schlesi,Friedrichshain-Kreuzberg
+448814806,supermarket,Edeka,Friedrichshain-Kreuzberg
+449994504,supermarket,Edeka,Steglitz-Zehlendorf
+452002193,supermarket,Edeka,Tempelhof-Schöneberg
+452385593,convenience,Multi Spätkauf,Lichtenberg
+453394268,supermarket,Netto Marken-Discount,Pankow
+454251024,convenience,Spätcampus,Neukölln
+458138650,convenience,Spätkauf Olive,Friedrichshain-Kreuzberg
+458752207,convenience,Mariendorfer back & spätkauf,Tempelhof-Schöneberg
+460331941,supermarket,Rewe,Mitte
+465318626,supermarket,Kaufland,Neukölln
+465318633,supermarket,Netto Marken-Discount,Neukölln
+469876091,supermarket,Penny,Charlottenburg-Wilmersdorf
+470471637,supermarket,Aldi Nord,Neukölln
+471301175,supermarket,Edeka,Treptow-Köpenick
+472501535,supermarket,Kaufland,Lichtenberg
+473066908,convenience,Gino´s Späti,Steglitz-Zehlendorf
+473611934,supermarket,Penny,Mitte
+473629401,convenience,Soldiner Späti,Mitte
+475897824,supermarket,Lidl,Friedrichshain-Kreuzberg
+476259949,convenience,Heimgetränke,Neukölln
+481148748,supermarket,Aldi Nord,Steglitz-Zehlendorf
+482585492,supermarket,Edeka,Tempelhof-Schöneberg
+482647762,supermarket,Lidl,Reinickendorf
+487485823,supermarket,Lidl,Steglitz-Zehlendorf
+492443106,supermarket,Aldi Nord,Charlottenburg-Wilmersdorf
+498839307,supermarket,Kaufland,Mitte
+499637619,supermarket,Edeka,Steglitz-Zehlendorf
+500057367,supermarket,Asia-Mexiko Supermarkt,Neukölln
+504156978,supermarket,REWE,Charlottenburg-Wilmersdorf
+505980713,supermarket,Rewe,Friedrichshain-Kreuzberg
+505996681,supermarket,Edeka,Friedrichshain-Kreuzberg
+506197795,convenience,Lateshop Café Roj,Pankow
+513956597,supermarket,Netto Marken-Discount,Friedrichshain-Kreuzberg
+519175242,supermarket,Lidl,Steglitz-Zehlendorf
+521227908,supermarket,Denns BioMarkt,Pankow
+521549245,supermarket,,Spandau
+524769051,convenience,Minimarkt Tegel,Reinickendorf
+529709164,supermarket,Edeka,Tempelhof-Schöneberg
+530715886,convenience,,Mitte
+530715910,convenience,Spätkauf & Backwaren,Mitte
+532438697,supermarket,Kaufland,Tempelhof-Schöneberg
+534878184,supermarket,Nah & Frisch,Charlottenburg-Wilmersdorf
+537588089,supermarket,Netto Marken-Discount,Charlottenburg-Wilmersdorf
+537753668,supermarket,Netto Marken-Discount,Tempelhof-Schöneberg
+539491913,convenience,Spätkauf,Treptow-Köpenick
+541077709,convenience,Spätkauf 19,Pankow
+544381902,supermarket,Penny,Neukölln
+546677899,supermarket,Aldi Nord,Lichtenberg
+549739056,supermarket,Aldi Nord,Lichtenberg
+549739435,supermarket,Kaufland,Lichtenberg
+550113673,supermarket,Rewe,Pankow
+550113674,supermarket,Netto,Pankow
+552357231,supermarket,Edeka,Reinickendorf
+560524658,convenience,Asia Markt Frischekorb,Pankow
+560525457,convenience,Verbrauchermarkt,Pankow
+560903128,supermarket,EDEKA,Tempelhof-Schöneberg
+565034858,supermarket,Rewe,Charlottenburg-Wilmersdorf
+565649878,supermarket,Bio Company,Mitte
+567546833,convenience,Petersburger Getränke Shop,Friedrichshain-Kreuzberg
+567546844,convenience,Eberty Point,Friedrichshain-Kreuzberg
+573381061,convenience,Quang Loi,Friedrichshain-Kreuzberg
+576051172,convenience,Lebensmittel,Friedrichshain-Kreuzberg
+576051178,convenience,Euro Spätkauf,Friedrichshain-Kreuzberg
+577380846,convenience,Papki,Pankow
+577383675,supermarket,Bolu,Mitte
+582748267,supermarket,Denns BioMarkt,Pankow
+582854288,supermarket,Eminem Supermarkt,Tempelhof-Schöneberg
+583760234,supermarket,Netto Marken-Discount,Pankow
+585144211,supermarket,,Tempelhof-Schöneberg
+586663202,convenience,Minimarkt,Friedrichshain-Kreuzberg
+587835276,supermarket,Netto,Charlottenburg-Wilmersdorf
+587835279,supermarket,EDEKA,Charlottenburg-Wilmersdorf
+588552735,convenience,Insaf Supermarkt,Pankow
+588557544,supermarket,Asia Choice,Pankow
+602528045,supermarket,Netto,Pankow
+602528055,supermarket,Netto Marken-Discount,Pankow
+602610690,supermarket,Rewe,Lichtenberg
+610199981,supermarket,Norma,Tempelhof-Schöneberg
+615607311,supermarket,Aldi Nord,Neukölln
+616298762,supermarket,Lidl,Charlottenburg-Wilmersdorf
+618021342,convenience,MiniMarkt,Neukölln
+618269382,supermarket,Penny,Lichtenberg
+620704357,convenience,laube shop,Neukölln
+620704359,convenience,,Neukölln
+620704361,convenience,Orient Rösterei,Neukölln
+620704393,supermarket,Lidl,Neukölln
+621170687,supermarket,Russia,Neukölln
+621202048,supermarket,Eurogida,Neukölln
+621903300,supermarket,Lidl,Friedrichshain-Kreuzberg
+624360866,supermarket,Edeka,Charlottenburg-Wilmersdorf
+626304112,convenience,Corner [+GLS-Paketshop],Pankow
+626859062,supermarket,Eurogida,Mitte
+632432196,supermarket,Kaufland,Lichtenberg
+634912181,supermarket,Edeka,Charlottenburg-Wilmersdorf
+635791562,supermarket,Rewe,Lichtenberg
+639566330,convenience,Backshop & Kiosk,Charlottenburg-Wilmersdorf
+646601544,supermarket,Aldi Nord,Mitte
+652049372,supermarket,Edeka,Neukölln
+652570198,supermarket,Edeka,Friedrichshain-Kreuzberg
+653287041,supermarket,Netto,Pankow
+653474129,supermarket,Rewe,Tempelhof-Schöneberg
+663226297,supermarket,Lidl,Friedrichshain-Kreuzberg
+663879954,supermarket,Netto Marken-Discount,Pankow
+664265053,supermarket,Kaufland,Pankow
+667211334,supermarket,Edeka,Charlottenburg-Wilmersdorf
+667211364,supermarket,Bio Company,Charlottenburg-Wilmersdorf
+667211372,supermarket,Edeka,Charlottenburg-Wilmersdorf
+667211402,supermarket,Edeka,Charlottenburg-Wilmersdorf
+667858504,convenience,Kiezkauf,Friedrichshain-Kreuzberg
+667867203,supermarket,Kaufland,Treptow-Köpenick
+668246085,supermarket,Aldi Nord,Steglitz-Zehlendorf
+668246091,supermarket,Nahkauf,Steglitz-Zehlendorf
+668246099,convenience,Pan Asia Markt,Steglitz-Zehlendorf
+672147735,supermarket,Nahkauf,Tempelhof-Schöneberg
+672157091,supermarket,Kaufland,Marzahn-Hellersdorf
+672732987,supermarket,Netto,Charlottenburg-Wilmersdorf
+674086082,supermarket,Bulgarische Lebensmittel,Spandau
+674100930,supermarket,Edeka,Spandau
+677581923,supermarket,Netto Marken-Discount,Treptow-Köpenick
+678967934,convenience,Bonbonwasser,Mitte
+678968266,supermarket,Netto Marken-Discount,Mitte
+681558877,supermarket,Penny,Charlottenburg-Wilmersdorf
+685354675,convenience,Oma Wenda,Lichtenberg
+691484696,supermarket,REWE,Tempelhof-Schöneberg
+693892008,supermarket,Netto City,Charlottenburg-Wilmersdorf
+695831680,supermarket,EDEKA,Charlottenburg-Wilmersdorf
+697714204,convenience,La Bodega,Pankow
+697907411,convenience,Spätkauf -Late Shopping,Pankow
+699532383,supermarket,Nahkauf,Neukölln
+699536319,supermarket,Rewe,Neukölln
+699713742,convenience,Boysen Späti,Lichtenberg
+700775293,convenience,Cleopatra's Oriental Food,Lichtenberg
+700775294,convenience,Trang Asia Supermarkt,Lichtenberg
+703744109,convenience,Mrs.Sporty,Neukölln
+703802172,supermarket,Ariston,Tempelhof-Schöneberg
+704002983,supermarket,Bio Company,Charlottenburg-Wilmersdorf
+705513419,supermarket,Nahkauf,Charlottenburg-Wilmersdorf
+707353241,convenience,Spätkauf Öztep,Mitte
+707425776,supermarket,Bolu,Mitte
+707425912,supermarket,Alezz Market,Mitte
+707452472,convenience,Backwaren,Mitte
+707456082,supermarket,Lidl,Mitte
+707490367,convenience,Kiosk,Mitte
+709045955,supermarket,Edeka,Charlottenburg-Wilmersdorf
+715040103,supermarket,EDEKA,Steglitz-Zehlendorf
+715911599,supermarket,Penny,Charlottenburg-Wilmersdorf
+715911673,supermarket,Edeka,Charlottenburg-Wilmersdorf
+718143847,supermarket,Edeka,Charlottenburg-Wilmersdorf
+721617843,supermarket,Netto Marken-Discount,Pankow
+725621498,convenience,Spætkauf am Rüdi,Charlottenburg-Wilmersdorf
+726126776,supermarket,Bio Company,Charlottenburg-Wilmersdorf
+728689944,supermarket,Edeka,Charlottenburg-Wilmersdorf
+728707803,supermarket,Grüner Laden,Mitte
+729587081,supermarket,Tariq Supermarkt,Mitte
+730172943,supermarket,Spice Junction,Tempelhof-Schöneberg
+731948133,convenience,Bodega,Mitte
+733864526,supermarket,REWE,Marzahn-Hellersdorf
+736620808,convenience,Kiezladen,Neukölln
+736787803,convenience,Pi pa po,Mitte
+745733025,convenience,small all,Neukölln
+746478626,convenience,Honigbienchen Späti & Bakery,Neukölln
+746853061,convenience,Babylon Café Bar,Pankow
+747081734,supermarket,Edeka,Spandau
+747081738,supermarket,Penny,Spandau
+747845608,convenience,Café Kiez,Treptow-Köpenick
+753361458,convenience,Flick Flack,Pankow
+754482402,supermarket,REWE,Reinickendorf
+766602125,supermarket,Rewe,Mitte
+766742192,supermarket,Edeka,Friedrichshain-Kreuzberg
+768671097,supermarket,Edeka,Lichtenberg
+769270131,convenience,Naturkost,Reinickendorf
+769364237,supermarket,Denns BioMarkt,Friedrichshain-Kreuzberg
+769849999,convenience,Resi's Spät Shop,Reinickendorf
+777083090,supermarket,International Supermarket,Friedrichshain-Kreuzberg
+778710944,convenience,Spätkauf,Pankow
+778710967,convenience,Polat's Minimarkt,Pankow
+783442851,convenience,Späti,Pankow
+790502632,convenience,Dilek,Pankow
+800531142,supermarket,Lidl,Steglitz-Zehlendorf
+802000083,supermarket,Nahkauf,Steglitz-Zehlendorf
+803582040,convenience,Brra Späti,Pankow
+808390952,supermarket,Penny,Lichtenberg
+808390999,supermarket,Rewe,Lichtenberg
+808391004,supermarket,Netto Marken-Discount,Lichtenberg
+808391009,supermarket,Rewe,Lichtenberg
+808406147,supermarket,Edeka,Reinickendorf
+808406149,supermarket,Edeka,Reinickendorf
+811921225,supermarket,Aldi Nord,Steglitz-Zehlendorf
+819757401,supermarket,Penny,Lichtenberg
+825094074,supermarket,Bioquell,Pankow
+828287036,supermarket,Bolu,Neukölln
+832835260,supermarket,Penny,Mitte
+832835278,supermarket,Kral Discount,Mitte
+833176050,supermarket,Rewe,Tempelhof-Schöneberg
+838429759,convenience,Kiosk 24,Friedrichshain-Kreuzberg
+838429794,convenience,Die Späti Brüder,Friedrichshain-Kreuzberg
+846251052,convenience,Bio Grande,Tempelhof-Schöneberg
+847029086,supermarket,Kutzner & Kutzner,Pankow
+847907650,convenience,Spätkauf 63,Treptow-Köpenick
+848169211,convenience,Kreuznacher Markt,Steglitz-Zehlendorf
+848871594,supermarket,Eurogida,Friedrichshain-Kreuzberg
+849520589,supermarket,Rewe,Treptow-Köpenick
+860022923,supermarket,Bio Company,Treptow-Köpenick
+861837755,convenience,Karam Al-Sham,Tempelhof-Schöneberg
+861870104,supermarket,NORMA,Marzahn-Hellersdorf
+863962594,convenience,Kiez Shop,Friedrichshain-Kreuzberg
+863962795,convenience,Boxi Spätshop,Friedrichshain-Kreuzberg
+863962912,convenience,Svenni's Nachtshop,Friedrichshain-Kreuzberg
+865186898,supermarket,Alnatura,Pankow
+866236232,supermarket,Asia Markt,Mitte
+867497539,convenience,Back und Späti Zwang,Mitte
+868336312,supermarket,Penny,Pankow
+868336319,supermarket,Rewe,Pankow
+886089002,convenience,Checkpoint Ali,Friedrichshain-Kreuzberg
+886154881,convenience,Spätify,Friedrichshain-Kreuzberg
+892779992,supermarket,Lidl,Pankow
+901013001,supermarket,Netto Marken-Discount,Pankow
+901799431,supermarket,Edeka,Neukölln
+910429968,supermarket,Bio Company,Mitte
+919491996,supermarket,EDEKA,Tempelhof-Schöneberg
+924072123,supermarket,Nahkauf,Friedrichshain-Kreuzberg
+939667458,convenience,Media Point,Mitte
+941363118,supermarket,Netto,Charlottenburg-Wilmersdorf
+947301033,convenience,Lebensmittel und Getränke,Pankow
+947968184,convenience,HEIM Getränke2,Friedrichshain-Kreuzberg
+947978148,convenience,C@ll Shop,Friedrichshain-Kreuzberg
+958150532,supermarket,Netto Marken-Discount,Friedrichshain-Kreuzberg
+959231215,convenience,Arslan's Mix,Friedrichshain-Kreuzberg
+960127307,supermarket,Lidl,Mitte
+975312179,supermarket,Asia-Mekong,Mitte
+975312186,convenience,BisSpäter,Mitte
+975878746,supermarket,Aldi Nord,Spandau
+976106227,supermarket,Lidl,Steglitz-Zehlendorf
+977283951,supermarket,Aldi Nord,Neukölln
+988401415,convenience,Mini-Markt,Treptow-Köpenick
+988558155,supermarket,Edeka,Mitte
+989194577,supermarket,Lidl,Pankow
+991750714,convenience,latenight shop,Neukölln
+1003885734,convenience,Panorama Spätkauf,Pankow
+1003894168,supermarket,Kiezmarkt,Friedrichshain-Kreuzberg
+1004454203,supermarket,Timi Asia Supermarkt,Steglitz-Zehlendorf
+1008550282,supermarket,Edeka,Spandau
+1028138858,convenience,Backshop Tabak&Presse,Neukölln
+1029675404,supermarket,Aldi Nord,Tempelhof-Schöneberg
+1030066956,supermarket,Aldi Nord,Lichtenberg
+1036581040,supermarket,Netto Marken-Discount,Friedrichshain-Kreuzberg
+1039403106,supermarket,Edeka,Charlottenburg-Wilmersdorf
+1039633309,supermarket,Netto Marken-Discount,Lichtenberg
+1065121023,supermarket,Kaufland,Spandau
+1070129764,supermarket,Nahkauf,Steglitz-Zehlendorf
+1080863820,supermarket,Bio Company,Steglitz-Zehlendorf
+1092250109,supermarket,Ceylan Supermarkt,Charlottenburg-Wilmersdorf
+1094096941,supermarket,REWE,Marzahn-Hellersdorf
+1095435039,convenience,Asia Mini Shop,Pankow
+1100350416,convenience,Danziger Express,Pankow
+1109675825,convenience,Asien Supermarkt Hao Cai Lei,Neukölln
+1110336185,supermarket,Edeka,Friedrichshain-Kreuzberg
+1110843201,supermarket,Rewe,Mitte
+1111017123,supermarket,Denns BioMarkt,Pankow
+1112868721,supermarket,Rewe,Neukölln
+1116716789,convenience,Lebensmittel,Pankow
+1120057646,supermarket,Penny,Pankow
+1120057650,supermarket,Netto Marken-Discount,Pankow
+1140906805,convenience,Ellîka Spätkauf,Friedrichshain-Kreuzberg
+1140914372,convenience,City Kiosk,Friedrichshain-Kreuzberg
+1140926746,convenience,K Mini Markt,Friedrichshain-Kreuzberg
+1140927943,convenience,Spätkauf am Ostbahnhof,Friedrichshain-Kreuzberg
+1140928753,convenience,Spätkauf Lebensmittel,Friedrichshain-Kreuzberg
+1140930611,convenience,Spätshop 68,Friedrichshain-Kreuzberg
+1140935486,convenience,Para Spätkauf,Friedrichshain-Kreuzberg
+1143798305,supermarket,Rewe,Pankow
+1147244150,convenience,dicker Hermann,Pankow
+1149021382,supermarket,Aldi Nord,Reinickendorf
+1149666418,supermarket,EDEKA,Tempelhof-Schöneberg
+1161375510,convenience,Jüli Späti,Mitte
+1165884653,convenience,I ♥️ Drink's Kiosk,Neukölln
+1172023257,convenience,Wohnung Werkstatt Garten Shop,Pankow
+1181625810,convenience,Esperanto,Friedrichshain-Kreuzberg
+1187333066,supermarket,Denns BioMarkt,Charlottenburg-Wilmersdorf
+1193352453,supermarket,Edeka,Tempelhof-Schöneberg
+1203692599,supermarket,Lidl,Mitte
+1207355255,supermarket,Phung,Tempelhof-Schöneberg
+1213234319,convenience,Gleim Shop,Pankow
+1221375859,convenience,Sipan Spätverkauf,Lichtenberg
+1224795204,supermarket,Mini Spar,Friedrichshain-Kreuzberg
+1224801762,supermarket,REWE,Neukölln
+1225127392,convenience,Mia's Späti,Spandau
+1225486132,supermarket,Denns BioMarkt,Neukölln
+1226244579,supermarket,Rewe,Charlottenburg-Wilmersdorf
+1229435273,convenience,Borsa,Charlottenburg-Wilmersdorf
+1234107297,supermarket,SuperCoop,Mitte
+1234547262,supermarket,Penny,Mitte
+1251129216,convenience,Spätkauf,Pankow
+1252306901,supermarket,Eurogida,Steglitz-Zehlendorf
+1252476612,supermarket,Lidl,Pankow
+1254238967,convenience,"Asia Lebensmittel, Tee & Geschenkartikel",Reinickendorf
+1254284372,supermarket,Rewe,Reinickendorf
+1255588542,convenience,kinzi discount,Friedrichshain-Kreuzberg
+1256746140,supermarket,LPG BioMarkt,Pankow
+1258615840,convenience,Spätshop,Friedrichshain-Kreuzberg
+1259381388,convenience,Minimarkt Mura,Lichtenberg
+1262166743,convenience,24 H Shop,Tempelhof-Schöneberg
+1262549048,supermarket,Asia Supermarkt,Charlottenburg-Wilmersdorf
+1269798909,convenience,Kiosk 21,Mitte
+1282080435,supermarket,Nazar Market,Charlottenburg-Wilmersdorf
+1293209218,convenience,Minimarkt,Lichtenberg
+1294273280,supermarket,Bio Company,Tempelhof-Schöneberg
+1305230438,convenience,Sultan Shop,Charlottenburg-Wilmersdorf
+1305796906,convenience,Back & Späti,Steglitz-Zehlendorf
+1306177277,supermarket,Radhaa,Neukölln
+1307115268,supermarket,Bereket Market,Neukölln
+1307115292,convenience,Sarikiz Spätkauf 44,Neukölln
+1311121901,convenience,Iran Shop,Charlottenburg-Wilmersdorf
+1311839516,supermarket,Bio Company,Friedrichshain-Kreuzberg
+1312144101,supermarket,City Supermarkt,Mitte
+1313284328,convenience,neon Spätkauf,Pankow
+1314614833,convenience,X-Berg 361 Market,Friedrichshain-Kreuzberg
+1315201887,convenience,Spätkauf,Treptow-Köpenick
+1320138052,convenience,Eis Mari,Friedrichshain-Kreuzberg
+1324860212,convenience,Späti Shop bei Baba,Treptow-Köpenick
+1327231904,convenience,Bioladen,Friedrichshain-Kreuzberg
+1327385267,convenience,Corner,Friedrichshain-Kreuzberg
+1332197461,convenience,,Tempelhof-Schöneberg
+1336718187,supermarket,Eurogida,Spandau
+1336738281,supermarket,Rewe,Friedrichshain-Kreuzberg
+1344436749,convenience,Spätkauf,Tempelhof-Schöneberg
+1345222866,convenience,The Shop's,Friedrichshain-Kreuzberg
+1346939681,convenience,Mini Markt,Mitte
+1346939765,convenience,Spätkauf Olive,Friedrichshain-Kreuzberg
+1346939892,convenience,Asia Markt,Mitte
+1348552225,convenience,Azzam Supermarkt,Neukölln
+1349696689,supermarket,Go Asia,Mitte
+1350982088,convenience,Spätverkauf,Lichtenberg
+1354602117,supermarket,LPG BioMarkt,Tempelhof-Schöneberg
+1356032933,convenience,Asia Super Shop,Friedrichshain-Kreuzberg
+1356471635,convenience,Kevser,Tempelhof-Schöneberg
+1362016421,supermarket,Netto,Marzahn-Hellersdorf
+1365702019,convenience,Sera Market,Spandau
+1370691440,supermarket,Edeka,Mitte
+1372320330,convenience,Spätkauf,Neukölln
+1374234428,convenience,Chiosk,Friedrichshain-Kreuzberg
+1377854757,convenience,Ela Spätkauf,Friedrichshain-Kreuzberg
+1379344535,supermarket,Centro Italia,Tempelhof-Schöneberg
+1379836611,supermarket,Netto,Reinickendorf
+1383599532,supermarket,Nahkauf,Pankow
+1389043771,convenience,City Spätkauf,Pankow
+1389419217,supermarket,Kauf Markt,Mitte
+1389419270,convenience,M&J Nightshop,Mitte
+1391580006,supermarket,REWE,Steglitz-Zehlendorf
+1394709850,supermarket,Edeka,Spandau
+1397070330,supermarket,Afghan Zamin Supermarkt,Tempelhof-Schöneberg
+1397070387,convenience,Staabi Back & Bistro Kiosk,Mitte
+1402023314,supermarket,Nahkauf,Friedrichshain-Kreuzberg
+1412188997,convenience,,Spandau
+1415880278,supermarket,Edeka,Mitte
+1417005880,supermarket,Edeka,Treptow-Köpenick
+1420865586,convenience,Akman Feinkost,Spandau
+1424999184,convenience,Day & Night Shop,Friedrichshain-Kreuzberg
+1445299193,convenience,Bies'm,Marzahn-Hellersdorf
+1446214034,supermarket,Penny,Friedrichshain-Kreuzberg
+1455764529,convenience,MultiMarkt3,Friedrichshain-Kreuzberg
+1458646421,convenience,Back Späti,Pankow
+1463883876,supermarket,Denns BioMarkt,Pankow
+1464069051,convenience,Regenbogen,Friedrichshain-Kreuzberg
+1465074342,supermarket,Wurzelwerk Bioladen,Friedrichshain-Kreuzberg
+1465075423,supermarket,Wurzelwerk Bioladen,Lichtenberg
+1468082518,supermarket,Rewe,Tempelhof-Schöneberg
+1471202665,convenience,Imbiss-Punjab;Punjab Spätkauf,Mitte
+1472157627,convenience,Robinhood Store,Neukölln
+1487167492,supermarket,Bio Company,Friedrichshain-Kreuzberg
+1489967322,convenience,Kraft Späti,Pankow
+1493309776,supermarket,REWE,Pankow
+1500108107,convenience,Junky's Point,Treptow-Köpenick
+1500156141,convenience,Pyza,Neukölln
+1500162209,supermarket,Rewe,Neukölln
+1500162675,supermarket,Aldi Nord,Neukölln
+1504564896,convenience,Minas Brasil,Friedrichshain-Kreuzberg
+1515489375,convenience,Bioladen Café,Mitte
+1531118797,convenience,Nazar Getränkeshop,Lichtenberg
+1531118804,convenience,Kiezladen,Lichtenberg
+1531989580,convenience,My Späti,Treptow-Köpenick
+1534211674,supermarket,Lidl,Marzahn-Hellersdorf
+1535054255,supermarket,EDEKA,Marzahn-Hellersdorf
+1544191098,supermarket,miniladen,Pankow
+1557191076,supermarket,Natur Pur,Lichtenberg
+1574753265,convenience,Niezuspäti,Mitte
+1578269286,convenience,Der Obstmann,Pankow
+1578857510,convenience,Gizem,Neukölln
+1584563390,convenience,Prenzlwood Späti 68,Pankow
+1585630534,supermarket,Rewe,Pankow
+1588155369,supermarket,HIT,Mitte
+1588325816,supermarket,Grüne Geiß,Marzahn-Hellersdorf
+1597742298,convenience,Spätkauf,Mitte
+1614361190,convenience,Lebensmittel Hillmann,Friedrichshain-Kreuzberg
+1614366959,convenience,Kiez Spirit,Friedrichshain-Kreuzberg
+1614528079,convenience,Olive,Friedrichshain-Kreuzberg
+1617419907,supermarket,Biomarkt Viverte,Steglitz-Zehlendorf
+1618669788,supermarket,Penny,Steglitz-Zehlendorf
+1625174234,convenience,Kiez-Kiosk,Treptow-Köpenick
+1628715657,supermarket,EDEKA,Marzahn-Hellersdorf
+1633204905,convenience,Hoa Mai Asia-Supermarkt,Friedrichshain-Kreuzberg
+1637021706,convenience,lieber Späti als nie,Friedrichshain-Kreuzberg
+1641888176,supermarket,Bio Company,Neukölln
+1644065979,supermarket,Aldi Nord,Charlottenburg-Wilmersdorf
+1653339106,convenience,Latino Point,Mitte
+1657989689,convenience,Hermes,Mitte
+1659325636,supermarket,Go Asia,Mitte
+1659884026,convenience,NightShop 43,Mitte
+1659884040,supermarket,Eurogida,Mitte
+1663350388,convenience,Späti's Baran,Friedrichshain-Kreuzberg
+1663969749,supermarket,Aldi Nord,Treptow-Köpenick
+1667160189,convenience,Baumschulen Späti,Treptow-Köpenick
+1668788004,convenience,We Love Späti,Charlottenburg-Wilmersdorf
+1669841847,supermarket,Denns BioMarkt,Reinickendorf
+1681303281,supermarket,REWE,Steglitz-Zehlendorf
+1692613275,convenience,Obst Gemüse Getränke Lebensmittel,Treptow-Köpenick
+1698191227,supermarket,Bio Company,Neukölln
+1699353556,supermarket,Baskent,Mitte
+1707008446,convenience,Sheran Shop,Lichtenberg
+1713176030,convenience,Azzam,Tempelhof-Schöneberg
+1713177124,convenience,நாகம்மா புடவையகம்,Tempelhof-Schöneberg
+1713393011,supermarket,Netto Marken-Discount,Steglitz-Zehlendorf
+1718182244,supermarket,Edeka,Spandau
+1720474146,supermarket,Nahkauf,Reinickendorf
+1734279076,supermarket,Nahkauf,Tempelhof-Schöneberg
+1742948314,convenience,Bäckerei Ergün,Pankow
+1743741230,convenience,Spätkauf,Charlottenburg-Wilmersdorf
+1754558319,supermarket,Netto Marken-Discount,Neukölln
+1758891018,convenience,MEY Getränke,Friedrichshain-Kreuzberg
+1766031942,convenience,späti,Friedrichshain-Kreuzberg
+1766338470,supermarket,Ledo,Charlottenburg-Wilmersdorf
+1767243397,supermarket,Intermarkt,Reinickendorf
+1768055811,supermarket,Bio Company,Pankow
+1769968053,convenience,,Pankow
+1773431934,supermarket,Netto City,Mitte
+1776155102,supermarket,Edeka,Neukölln
+1777152612,convenience,Alkassem,Marzahn-Hellersdorf
+1778043747,supermarket,Rewe,Pankow
+1779257032,supermarket,Rewe,Neukölln
+1794592994,supermarket,Penny,Pankow
+1807541768,convenience,Bäckerei & Café 36,Friedrichshain-Kreuzberg
+1809578947,supermarket,Edeka,Spandau
+1812280451,supermarket,Aldi Nord,Mitte
+1812280461,supermarket,Denns BioMarkt,Mitte
+1814105912,convenience,Central Coffee,Friedrichshain-Kreuzberg
+1814543072,convenience,The 25 Hours Store,Mitte
+1816817789,supermarket,Go Asia,Mitte
+1819928545,supermarket,Nahkauf,Tempelhof-Schöneberg
+1820978713,convenience,Späti 4 You,Mitte
+1824743955,supermarket,Aldi Nord,Charlottenburg-Wilmersdorf
+1831972687,convenience,Vervielfältigungsservice Breitfeld,Pankow
+1835293283,supermarket,Penny,Steglitz-Zehlendorf
+1843136483,convenience,Spektrum Lebensfreude,Pankow
+1845262965,convenience,pir Getränke,Pankow
+1846516833,supermarket,Edeka,Pankow
+1846783043,supermarket,Rewe,Pankow
+1847156092,convenience,Tausend Dinge,Mitte
+1848217298,supermarket,Asiamarkt,Friedrichshain-Kreuzberg
+1848909329,convenience,Jederzeit Späti,Neukölln
+1862169692,convenience,Kiezladen,Friedrichshain-Kreuzberg
+1863559158,supermarket,Lekr,Pankow
+1866365545,convenience,Internet-Telecafe,Mitte
+1869640501,supermarket,Netto Marken-Discount,Lichtenberg
+1869640502,supermarket,Penny,Lichtenberg
+1869640508,supermarket,Rewe,Lichtenberg
+1871110142,convenience,SUR Spätkauf,Treptow-Köpenick
+1871927027,supermarket,Edeka,Tempelhof-Schöneberg
+1873679231,supermarket,Edeka,Friedrichshain-Kreuzberg
+1875070756,convenience,Späti Bro's,Pankow
+1882245298,supermarket,Lidl,Charlottenburg-Wilmersdorf
+1906549344,supermarket,Netto City,Charlottenburg-Wilmersdorf
+1907577425,convenience,Spätkauf,Neukölln
+1907577490,supermarket,Azzam Supermarket,Neukölln
+1909902419,convenience,Back&Caffee Eck,Friedrichshain-Kreuzberg
+1912183755,convenience,GP GetränkeMarkt,Mitte
+1915389756,supermarket,Edeka,Charlottenburg-Wilmersdorf
+1915389772,convenience,Keno,Charlottenburg-Wilmersdorf
+1918454955,supermarket,Kaufland,Neukölln
+1923316601,convenience,cebe Werksverkauf,Neukölln
+1923320817,convenience,Milchhof Mendler,Neukölln
+1928634713,convenience,Presseshop & Spätkauf,Mitte
+1928636123,convenience,Spätkauf,Pankow
+1946125618,supermarket,Nahkauf,Neukölln
+1946787755,supermarket,Edeka,Pankow
+1947086939,convenience,Späti Alte Apotheke,Friedrichshain-Kreuzberg
+1948128103,supermarket,LPG BioMarkt,Charlottenburg-Wilmersdorf
+1948899764,convenience,Sidar Mini Market,Charlottenburg-Wilmersdorf
+1964964493,convenience,Kiosk bei Ela-Ma,Steglitz-Zehlendorf
+1965270924,convenience,Kiosk 23,Neukölln
+1965270960,convenience,CAN Getränke,Neukölln
+1965863431,convenience,Spätverkauf und Internet,Friedrichshain-Kreuzberg
+1966836915,convenience,Micha's Marktplatz,Charlottenburg-Wilmersdorf
+1969213798,supermarket,Denns BioMarkt,Tempelhof-Schöneberg
+1979735269,convenience,Weltladen A Janela,Charlottenburg-Wilmersdorf
+1979799014,convenience,Sibir,Treptow-Köpenick
+1980987092,convenience,Kiez Shop,Friedrichshain-Kreuzberg
+1981140798,convenience,Mini Markt,Lichtenberg
+1985536781,convenience,Automatico,Charlottenburg-Wilmersdorf
+1988000838,convenience,Jashims Tante-Emma-Laden,Mitte
+1995012778,supermarket,Lidl,Friedrichshain-Kreuzberg
+1995346085,supermarket,Aldi Nord,Neukölln
+1995346097,supermarket,Edeka,Neukölln
+2013009700,supermarket,Edeka,Friedrichshain-Kreuzberg
+2018958606,convenience,Reformhaus Demski,Steglitz-Zehlendorf
+2018959799,convenience,Reformhaus Demski,Steglitz-Zehlendorf
+2026168141,supermarket,Penny,Mitte
+2029768594,convenience,Deutsche Post;DHL;Postbank;Western Union,Charlottenburg-Wilmersdorf
+2038240136,supermarket,Penny,Marzahn-Hellersdorf
+2047765230,supermarket,Edeka,Steglitz-Zehlendorf
+2050365795,supermarket,Edeka,Friedrichshain-Kreuzberg
+2072375894,convenience,Kaiser Kiosk,Tempelhof-Schöneberg
+2072853940,convenience,Späti International,Neukölln
+2082343419,supermarket,Edeka,Charlottenburg-Wilmersdorf
+2086361728,supermarket,Nahkauf,Friedrichshain-Kreuzberg
+2090041491,supermarket,aima Supermarkt,Neukölln
+2126092520,convenience,Trinko Store,Neukölln
+2127393893,convenience,Backshop,Mitte
+2131565441,convenience,Feinkost Häusler,Steglitz-Zehlendorf
+2137158125,supermarket,Rewe,Pankow
+2139861397,supermarket,Vom Einfachen das Gute,Charlottenburg-Wilmersdorf
+2140006472,supermarket,Edeka,Pankow
+2141778348,supermarket,LPG BioMarkt,Treptow-Köpenick
+2148260152,convenience,Flora Bäckerei & Spätkauf,Pankow
+2179167888,supermarket,Alnatura,Mitte
+2181178527,convenience,Tobacco & Drinks,Friedrichshain-Kreuzberg
+2183538439,supermarket,Edeka,Charlottenburg-Wilmersdorf
+2183841807,convenience,E-36 Late Night,Friedrichshain-Kreuzberg
+2183996084,supermarket,Dr. Pogo,Neukölln
+2190106003,convenience,Intern@net Call-Center,Friedrichshain-Kreuzberg
+2209740269,supermarket,Denns BioMarkt,Charlottenburg-Wilmersdorf
+2238828808,supermarket,Rewe,Friedrichshain-Kreuzberg
+2251292710,supermarket,Rewe,Marzahn-Hellersdorf
+2251295174,supermarket,REWE,Charlottenburg-Wilmersdorf
+2261408339,supermarket,Lidl,Pankow
+2262896307,supermarket,Denns BioMarkt,Steglitz-Zehlendorf
+2264130308,supermarket,Denns BioMarkt,Spandau
+2266759473,convenience,Aqua Getränke- und Weinhandlung,Friedrichshain-Kreuzberg
+2270842497,supermarket,Mały Książę,Friedrichshain-Kreuzberg
+2280615913,supermarket,Eurogida,Tempelhof-Schöneberg
+2281044266,supermarket,Düzgün,Neukölln
+2281192689,convenience,Relax Spätkauf,Neukölln
+2285962041,convenience,Kısmet Market,Tempelhof-Schöneberg
+2286174929,supermarket,Edeka,Tempelhof-Schöneberg
+2286884682,convenience,Weichardts Hofladen,Spandau
+2287696877,supermarket,Bolu,Neukölln
+2287699197,convenience,Asia Markt,Mitte
+2290106962,supermarket,Alnatura,Charlottenburg-Wilmersdorf
+2296927807,convenience,Doppelpack Handels GmbH,Pankow
+2297383210,convenience,Ultra Kiosk,Mitte
+2300052118,convenience,First Class Telecafe,Mitte
+2300052127,convenience,Max-Multi Shop,Mitte
+2301610392,convenience,Sen Market,Mitte
+2301610395,convenience,Spätshop,Mitte
+2303114798,convenience,Abritus,Mitte
+2303114813,convenience,Afroshop Marula,Mitte
+2305236082,convenience,Bil's Space,Mitte
+2306426962,convenience,,Mitte
+2314280248,supermarket,Eurogida,Friedrichshain-Kreuzberg
+2323707525,supermarket,Rewe,Pankow
+2324406336,supermarket,Go Asia,Charlottenburg-Wilmersdorf
+2324410164,supermarket,Elmas Market,Charlottenburg-Wilmersdorf
+2332757501,convenience,Antipasto,Neukölln
+2335055081,convenience,Kiosk am Mariannen,Friedrichshain-Kreuzberg
+2335083233,convenience,Day & Night Shop [+Hermes Paketshop],Friedrichshain-Kreuzberg
+2335091426,convenience,Mini Markt,Friedrichshain-Kreuzberg
+2339246305,supermarket,Edeka,Charlottenburg-Wilmersdorf
+2342347250,convenience,Spätkauf,Neukölln
+2347507117,supermarket,Edeka,Charlottenburg-Wilmersdorf
+2352412654,convenience,T.G.E.,Charlottenburg-Wilmersdorf
+2352673943,convenience,Kollektiv Bioase,Neukölln
+2361562308,convenience,Elas Spätkauf 35,Tempelhof-Schöneberg
+2376977543,supermarket,Edeka,Charlottenburg-Wilmersdorf
+2386082873,supermarket,FrischeParadies,Charlottenburg-Wilmersdorf
+2398339919,supermarket,Netto,Pankow
+2402339483,convenience,Cennet,Friedrichshain-Kreuzberg
+2402905128,convenience,Spätkauf,Tempelhof-Schöneberg
+2403972911,convenience,Getränkeshop,Friedrichshain-Kreuzberg
+2406781814,supermarket,Denns BioMarkt,Mitte
+2420128428,supermarket,Denns BioMarkt,Friedrichshain-Kreuzberg
+2420799063,convenience,Clerk's Späti,Pankow
+2420918363,convenience,Mini Markt Tieba,Reinickendorf
+2424332330,supermarket,Aldi Nord,Treptow-Köpenick
+2426050677,supermarket,Alnatura,Friedrichshain-Kreuzberg
+2426072063,supermarket,Denns BioMarkt,Steglitz-Zehlendorf
+2429480918,convenience,Jung Shop,Friedrichshain-Kreuzberg
+2429501927,convenience,Meet Kiosk Spätverkauf,Friedrichshain-Kreuzberg
+2432876317,convenience,Kiosk Burhan Aykut,Friedrichshain-Kreuzberg
+2438849736,convenience,Select Drinks & More,Friedrichshain-Kreuzberg
+2439759173,supermarket,Rewe,Charlottenburg-Wilmersdorf
+2445456646,convenience,Sweet Mini Markt,Charlottenburg-Wilmersdorf
+2451544042,supermarket,Bio Company,Mitte
+2454290040,convenience,Spätkauf,Tempelhof-Schöneberg
+2463153046,supermarket,Rewe,Mitte
+2464138931,supermarket,Bio Company,Mitte
+2472120999,supermarket,Bio Company,Tempelhof-Schöneberg
+2482984708,supermarket,Sengül Market,Mitte
+2484347004,convenience,Heil Quelle,Neukölln
+2484347012,convenience,Havin,Neukölln
+2487590990,supermarket,Denns BioMarkt,Pankow
+2495554577,supermarket,Edeka,Friedrichshain-Kreuzberg
+2495554583,supermarket,Netto Marken-Discount,Friedrichshain-Kreuzberg
+2496651179,convenience,Café Tinto,Friedrichshain-Kreuzberg
+2499997002,supermarket,Aldi Nord,Pankow
+2511149696,supermarket,Landladen Kastaven,Lichtenberg
+2532870781,convenience,TAEO Thai Supermarkt,Charlottenburg-Wilmersdorf
+2538714890,convenience,Duman Spätkauf - Lyca Mobile Partner,Pankow
+2548523874,supermarket,Aldi Nord,Lichtenberg
+2559224466,supermarket,bioso Naturkost und Café,Tempelhof-Schöneberg
+2566382658,convenience,Back & Späti,Mitte
+2571168397,convenience,Samariter Tourist Shop,Friedrichshain-Kreuzberg
+2591225594,convenience,Alpha and Omega International Afro Shop,Neukölln
+2611034642,supermarket,Norma,Lichtenberg
+2618499940,convenience,ASIA Lebensmittel,Treptow-Köpenick
+2623904878,supermarket,EDEKA,Tempelhof-Schöneberg
+2625393031,convenience,Bauerngarten,Friedrichshain-Kreuzberg
+2631445467,convenience,Spätkauf Stadt-Kiosk,Neukölln
+2634887168,supermarket,Lidl,Tempelhof-Schöneberg
+2641521427,convenience,Drinkshop,Friedrichshain-Kreuzberg
+2654574019,convenience,Moonshine Spätkauf,Mitte
+2663080756,convenience,Kiez Einkaufseck,Lichtenberg
+2676934170,supermarket,Netto Marken-Discount,Marzahn-Hellersdorf
+2688507896,convenience,Azam Getränkeshop Spätkauf,Neukölln
+2690026209,convenience,Best of Späti,Friedrichshain-Kreuzberg
+2705016631,supermarket,LPG BioMarkt,Steglitz-Zehlendorf
+2729010572,convenience,Semsur,Neukölln
+2736043858,convenience,Spät & Backshop,Mitte
+2745722989,convenience,Asia - asiatische Lebensmittel Geschenkartikel,Mitte
+2748206479,supermarket,Vinh-Loi Asien-Supermarkt,Steglitz-Zehlendorf
+2748240260,supermarket,Vinh-Loi,Mitte
+2752211152,convenience,Akso Export,Mitte
+2752211158,convenience,Balkan,Mitte
+2752211176,convenience,Orientshop,Mitte
+2756495812,convenience,Spätkauf,Mitte
+2756763461,convenience,Yiğido 58 Spätkauf,Mitte
+2756763474,convenience,Spätkauf,Mitte
+2769572946,convenience,T.I.C 2,Friedrichshain-Kreuzberg
+2782835422,supermarket,Edeka,Reinickendorf
+2782835448,supermarket,Lidl,Reinickendorf
+2796270178,convenience,See U Späti,Friedrichshain-Kreuzberg
+2796341489,supermarket,Bahia,Friedrichshain-Kreuzberg
+2796342271,supermarket,Biotopia,Friedrichshain-Kreuzberg
+2796736339,convenience,Long Shop,Mitte
+2801187847,convenience,7 days Late Shop,Charlottenburg-Wilmersdorf
+2807783135,supermarket,Lidl,Friedrichshain-Kreuzberg
+2813482370,convenience,Lycamobile,Neukölln
+2821719682,supermarket,Norma,Treptow-Köpenick
+2824979767,convenience,Camel,Friedrichshain-Kreuzberg
+2827585866,convenience,Ed & Fred Nussdepot,Mitte
+2827585882,supermarket,Doğan Supermarkt,Mitte
+2835612698,supermarket,Penny,Tempelhof-Schöneberg
+2850019701,supermarket,Kaufland,Reinickendorf
+2850406401,supermarket,Kiez-Frische,Tempelhof-Schöneberg
+2853634779,supermarket,Edeka,Treptow-Köpenick
+2860326047,convenience,Tam Phuc Asia Shop Spätkauf,Mitte
+2862295897,convenience,Djangos Place,Friedrichshain-Kreuzberg
+2864448355,supermarket,EDEKA,Neukölln
+2866172985,supermarket,Netto,Lichtenberg
+2873890929,convenience,Esso,Spandau
+2874686038,convenience,Infinity,Tempelhof-Schöneberg
+2874686040,convenience,Schland Night Shop,Tempelhof-Schöneberg
+2877252373,convenience,Spätverkauf,Marzahn-Hellersdorf
+2881543413,convenience,Hofladen im Kiez (Bioladen),Charlottenburg-Wilmersdorf
+2882702745,supermarket,Bio Company,Charlottenburg-Wilmersdorf
+2886852045,convenience,Elan,Pankow
+2926167818,convenience,Späti47,Neukölln
+2935214601,convenience,Akasya Spätkauf,Friedrichshain-Kreuzberg
+2935241502,convenience,Abschnitt 36,Friedrichshain-Kreuzberg
+2935359001,convenience,bio goods,Pankow
+2935386822,convenience,Elbe Getränke,Neukölln
+2935486802,supermarket,Kosherlife Koshere Lebensmittel,Mitte
+2935555501,convenience,MultiMarkt,Friedrichshain-Kreuzberg
+2936781767,supermarket,EDEKA,Reinickendorf
+2952546837,supermarket,Bolu,Reinickendorf
+2953781233,convenience,Spätkauf,Reinickendorf
+2953846658,convenience,Kaufshop Bafi,Reinickendorf
+2958353241,convenience,Späti One,Pankow
+2962777900,convenience,Späti am Stutti,Charlottenburg-Wilmersdorf
+2966075122,supermarket,Kaufland,Mitte
+2973862795,convenience,#mein Spaetkauf,Charlottenburg-Wilmersdorf
+2975527957,supermarket,Netto Marken-Discount,Lichtenberg
+2979443782,supermarket,Bio Company,Pankow
+2985061530,supermarket,Lidl,Charlottenburg-Wilmersdorf
+2985073366,supermarket,Bio Company,Charlottenburg-Wilmersdorf
+2987804839,convenience,Miss and Mister,Tempelhof-Schöneberg
+3004064464,convenience,Weltladen Köpenick,Treptow-Köpenick
+3016943176,supermarket,Nahkauf,Steglitz-Zehlendorf
+3021118316,supermarket,NP,Marzahn-Hellersdorf
+3039142020,supermarket,Netto Marken-Discount,Treptow-Köpenick
+3051910417,supermarket,Denns BioMarkt,Charlottenburg-Wilmersdorf
+3060693588,supermarket,Lidl,Tempelhof-Schöneberg
+3072013563,convenience,Botan Späti,Friedrichshain-Kreuzberg
+3073260197,convenience,Spätkauf Wrangelkiez,Friedrichshain-Kreuzberg
+3073291314,convenience,Spätverkauf,Friedrichshain-Kreuzberg
+3074531911,convenience,Original Unverpackt,Friedrichshain-Kreuzberg
+3079828154,supermarket,Eurogida,Charlottenburg-Wilmersdorf
+3081225430,supermarket,Indomarkt,Mitte
+3098845419,supermarket,Aldi Nord,Steglitz-Zehlendorf
+3112849844,supermarket,Kaufland,Pankow
+3113099753,convenience,Spätkauf,Treptow-Köpenick
+3113178261,supermarket,Ledo,Charlottenburg-Wilmersdorf
+3117324769,supermarket,Rewe,Mitte
+3140301723,convenience,Müller Eck,Mitte
+3149431447,convenience,Krokodil Späti,Mitte
+3157747970,convenience,Kiosk,Mitte
+3166307701,supermarket,Norma,Mitte
+3175690877,supermarket,Rewe,Marzahn-Hellersdorf
+3209504900,convenience,Late Shop,Friedrichshain-Kreuzberg
+3212168336,supermarket,REWE,Spandau
+3215985724,convenience,Uli’s Spätkauf,Friedrichshain-Kreuzberg
+3216719429,supermarket,Örs Market,Friedrichshain-Kreuzberg
+3218143489,supermarket,Bio Company,Mitte
+3221929062,convenience,Der kleine Laden Spätkauf,Mitte
+3228366761,convenience,Nogi,Friedrichshain-Kreuzberg
+3239265254,convenience,"Stern Backshop, Stehcafe, Kiosk",Lichtenberg
+3256799991,supermarket,Sattva,Friedrichshain-Kreuzberg
+3266123514,supermarket,Sila-Markt,Mitte
+3267343770,convenience,Kwik Markt,Neukölln
+3284007561,convenience,Back & Spätshop,Reinickendorf
+3286264361,convenience,Mauerkiosk,Mitte
+3294052227,supermarket,Alnatura,Treptow-Köpenick
+3306498748,convenience,Kiezmarkt,Pankow
+3307282338,supermarket,EDEKA,Marzahn-Hellersdorf
+3312315281,convenience,Spätinn2,Neukölln
+3333071085,convenience,Kiosk,Reinickendorf
+3343659747,supermarket,Rewe,Tempelhof-Schöneberg
+3348712211,convenience,Kiezkiosk,Friedrichshain-Kreuzberg
+3354414093,supermarket,Denns BioMarkt,Pankow
+3354444673,supermarket,Bio Company,Charlottenburg-Wilmersdorf
+3362345317,convenience,Familia Market,Reinickendorf
+3373144216,convenience,JWANspäti,Neukölln
+3382994864,supermarket,Rewe,Pankow
+3383020379,convenience,Spätshop + Bäckerei,Pankow
+3384540738,convenience,Spätkauf,Pankow
+3385301270,supermarket,Bio Company,Pankow
+3391048641,convenience,Möllis Shop,Lichtenberg
+3393706957,convenience,Spätkauf,Pankow
+3393947819,convenience,Tabak Presse,Mitte
+3398525115,convenience,Eldenaer Spätkauf 28,Friedrichshain-Kreuzberg
+3401898908,supermarket,LPG BioMarkt,Tempelhof-Schöneberg
+3427380188,supermarket,Denns BioMarkt,Neukölln
+3442711034,convenience,Mamas Spätkauf,Treptow-Köpenick
+3442719667,convenience,M&S Spätkauf,Treptow-Köpenick
+3442721070,convenience,Asia Lebensmittel,Treptow-Köpenick
+3442739322,convenience,Ost-West Späti,Treptow-Köpenick
+3446653825,supermarket,BioInsel,Tempelhof-Schöneberg
+3452115332,convenience,Kasatschok Russische Spezialitäten,Pankow
+3465014812,convenience,RK Markt,Pankow
+3465014815,convenience,Almaraii,Pankow
+3472128868,supermarket,Alnatura,Tempelhof-Schöneberg
+3486395920,supermarket,Netto Marken-Discount,Treptow-Köpenick
+3488849733,supermarket,Penny,Tempelhof-Schöneberg
+3499253021,supermarket,Denns BioMarkt,Friedrichshain-Kreuzberg
+3499262003,convenience,Spätkauf,Friedrichshain-Kreuzberg
+3506086153,supermarket,Punjab Foods Afro Shop,Mitte
+3518024330,convenience,We Love Späti,Pankow
+3525872327,convenience,,Pankow
+3530849181,convenience,Spätkauf Astier,Charlottenburg-Wilmersdorf
+3563938494,supermarket,Schnittstelle,Friedrichshain-Kreuzberg
+3570845450,convenience,Zora,Steglitz-Zehlendorf
+3577574383,supermarket,Bolu,Mitte
+3578282893,convenience,Minimarkt,Pankow
+3578321975,convenience,Oker Markt,Neukölln
+3588747520,supermarket,Denns BioMarkt,Tempelhof-Schöneberg
+3590230294,convenience,Spätshop,Charlottenburg-Wilmersdorf
+3602855064,convenience,KompaktKauf,Charlottenburg-Wilmersdorf
+3615273496,convenience,Lebensmittel [+ DPD- & UPS Paketshop],Friedrichshain-Kreuzberg
+3618538618,supermarket,Edeka,Reinickendorf
+3629578699,supermarket,Zora Supermarkt,Mitte
+3632641114,supermarket,Biolino,Tempelhof-Schöneberg
+3632641125,convenience,Haupt Getränke,Tempelhof-Schöneberg
+3632644957,supermarket,Go Asia,Tempelhof-Schöneberg
+3644133594,convenience,Tobacco & Drinks,Friedrichshain-Kreuzberg
+3644274093,supermarket,Asia Kauf,Tempelhof-Schöneberg
+3644425794,supermarket,Netto,Friedrichshain-Kreuzberg
+3644478493,supermarket,Rewe,Treptow-Köpenick
+3666631698,supermarket,Netto Marken-Discount,Tempelhof-Schöneberg
+3666951531,supermarket,Aldi Nord,Pankow
+3672491276,convenience,M&M Kiosk,Friedrichshain-Kreuzberg
+3672738935,supermarket,Edeka,Spandau
+3677450357,convenience,Spätie,Spandau
+3678881034,convenience,Spätkauf,Charlottenburg-Wilmersdorf
+3682950108,supermarket,Aldi Nord,Reinickendorf
+3685604688,supermarket,Edeka,Lichtenberg
+3686065800,supermarket,HIT,Charlottenburg-Wilmersdorf
+3686251705,convenience,Sonnen Spätkauf,Neukölln
+3710407323,convenience,Mini Market,Charlottenburg-Wilmersdorf
+3712221852,supermarket,Nazar Supermarkt,Tempelhof-Schöneberg
+3712223331,convenience,Spätkauf,Tempelhof-Schöneberg
+3712391645,convenience,Kaiser Spätkauf,Charlottenburg-Wilmersdorf
+3717599468,convenience,Yorma's,Mitte
+3721863451,convenience,Späti Bull,Charlottenburg-Wilmersdorf
+3749094125,convenience,Fee's Getränkeladen,Neukölln
+3750154925,convenience,Spätkauf,Friedrichshain-Kreuzberg
+3757302128,convenience,Prime Shop,Mitte
+3772659942,supermarket,Rewe,Lichtenberg
+3779407694,supermarket,Mitte Meer,Tempelhof-Schöneberg
+3789168245,convenience,Asia Supermarkt,Treptow-Köpenick
+3789200614,convenience,Spätkauf 30,Treptow-Köpenick
+3792656709,convenience,Spätkauf 49,Treptow-Köpenick
+3798391366,convenience,Späti Wood,Tempelhof-Schöneberg
+3803590073,convenience,Multi Shop,Mitte
+3811248574,convenience,Mini-Markt,Reinickendorf
+3826013967,convenience,Late Night Shop,Tempelhof-Schöneberg
+3826451055,supermarket,Bolu,Tempelhof-Schöneberg
+3826451957,supermarket,Denns BioMarkt,Tempelhof-Schöneberg
+3837671815,supermarket,Go Asia,Tempelhof-Schöneberg
+3841171912,convenience,Späti 4 You,Mitte
+3851784124,supermarket,Bio Company,Friedrichshain-Kreuzberg
+3855567148,supermarket,Eurogida,Tempelhof-Schöneberg
+3858762686,supermarket,Baraka Supermarkt,Tempelhof-Schöneberg
+3859397150,supermarket,Go Asia,Tempelhof-Schöneberg
+3862782311,supermarket,Edeka,Charlottenburg-Wilmersdorf
+3862836914,convenience,,Charlottenburg-Wilmersdorf
+3873919795,supermarket,Norma,Treptow-Köpenick
+3874366757,convenience,Späti Mustafa,Friedrichshain-Kreuzberg
+3884577676,convenience,Spätkauf 24/7,Mitte
+3886927364,convenience,Kiosk,Mitte
+3889187276,supermarket,Edeka,Pankow
+3896292628,convenience,Day & Night Shop,Friedrichshain-Kreuzberg
+3898818522,supermarket,Bio Company,Pankow
+3900293181,supermarket,Nahkauf,Spandau
+3901340571,convenience,Späti,Pankow
+3906099257,supermarket,Denns BioMarkt,Mitte
+3906183599,convenience,Edison 56,Treptow-Köpenick
+3906890058,convenience,Harpha Kiosk,Friedrichshain-Kreuzberg
+3908348111,supermarket,Denns BioMarkt,Treptow-Köpenick
+3909159026,convenience,Spätkauf Watt-Eck 81,Treptow-Köpenick
+3909557432,supermarket,Asia Lebensmittel,Treptow-Köpenick
+3909569394,convenience,Orient Lebensmittel,Treptow-Köpenick
+3912873852,convenience,,Treptow-Köpenick
+3914046328,convenience,Albrecht,Steglitz-Zehlendorf
+3916619327,supermarket,Bio Company,Neukölln
+3922305547,supermarket,Denns BioMarkt,Neukölln
+3933415411,convenience,B&P Spezialmarkt,Friedrichshain-Kreuzberg
+3933417011,convenience,Späti Reisebedarf & Souvenirs,Friedrichshain-Kreuzberg
+3937515257,convenience,The 25 Hours Store,Mitte
+3937876893,convenience,7. Himmel,Mitte
+3954780447,convenience,Perle Spätkauf,Mitte
+3964762127,supermarket,Aldi Nord,Tempelhof-Schöneberg
+3964762128,supermarket,Edeka,Tempelhof-Schöneberg
+3968793066,convenience,Mini-Markt „Tante Emma Laden 2.0“,Pankow
+3969486836,convenience,Backshop by Hamo,Lichtenberg
+3978727085,supermarket,Denns BioMarkt,Treptow-Köpenick
+3982921773,convenience,Spätkauf,Lichtenberg
+3987047647,convenience,Schneller Back & Spätkauf,Treptow-Köpenick
+3987047649,supermarket,Aldi Nord,Mitte
+3987051080,convenience,Spätkauf,Pankow
+3987051081,convenience,Mercan,Mitte
+3987051082,convenience,Berliner Späti e.V.,Neukölln
+3989777458,supermarket,Edeka,Friedrichshain-Kreuzberg
+4004578362,convenience,Die Abfüller Lust auf Genuss,Steglitz-Zehlendorf
+4017367047,supermarket,Rewe,Tempelhof-Schöneberg
+4024075047,supermarket,Anant Indischer Supermarkt,Neukölln
+4034592725,supermarket,Norma,Friedrichshain-Kreuzberg
+4066840139,convenience,Spätkauf OstX,Friedrichshain-Kreuzberg
+4068008870,supermarket,Alnatura,Charlottenburg-Wilmersdorf
+4068008871,supermarket,Alnatura,Mitte
+4068008872,supermarket,Alnatura,Mitte
+4080663931,supermarket,Denns BioMarkt,Treptow-Köpenick
+4090281105,supermarket,Denns BioMarkt,Pankow
+4098463845,convenience,Pano Bakery,Tempelhof-Schöneberg
+4100572573,convenience,Youssef - Orientalische Lebensmittel,Mitte
+4100572574,convenience,Townie's,Mitte
+4102963961,convenience,Soda,Mitte
+4109578506,convenience,Neon Späti,Mitte
+4109584179,convenience,Späti,Mitte
+4111804289,convenience,Spätkauf,Neukölln
+4119293448,supermarket,Atix,Mitte
+4131336489,convenience,Finesse,Charlottenburg-Wilmersdorf
+4135097790,convenience,Spätkauf,Neukölln
+4136416728,convenience,Oslo Späti,Mitte
+4138580438,convenience,Atti Asia Markt,Mitte
+4139402061,convenience,Kiosk 45,Mitte
+4139411321,convenience,Spätkauf,Mitte
+4139464889,convenience,Adanas Spätkauf,Mitte
+4149934389,convenience,Kiosk Beycani,Pankow
+4153062561,supermarket,Samariter Unverpackt,Friedrichshain-Kreuzberg
+4153062563,convenience,SoSo,Friedrichshain-Kreuzberg
+4155950167,convenience,Orsa Discount,Mitte
+4157153871,convenience,Der Laden,Friedrichshain-Kreuzberg
+4179406780,supermarket,Netto Marken-Discount,Mitte
+4185555186,convenience,KGB - Koschys Gemüse Butze,Friedrichshain-Kreuzberg
+4188120734,convenience,Spätkauf,Treptow-Köpenick
+4188125646,convenience,Späti 4 you,Friedrichshain-Kreuzberg
+4188213618,convenience,Späti 38,Mitte
+4200072390,convenience,Kiosk Area 44,Neukölln
+4222272402,convenience,,Mitte
+4223491592,convenience,Loan's Supermarkt,Friedrichshain-Kreuzberg
+4224268256,supermarket,Lidl,Mitte
+4225752738,convenience,Der kleine Laden,Mitte
+4232340092,supermarket,Bolu,Spandau
+4234162693,supermarket,Penny,Mitte
+4244204867,supermarket,nahcity,Mitte
+4244678196,convenience,Spätkauf,Mitte
+4250113292,convenience,Kompaktkauf,Charlottenburg-Wilmersdorf
+4271022999,supermarket,Bio Company,Spandau
+4298702900,convenience,Drinks House,Mitte
+4304138890,convenience,Shop & Specialities,Tempelhof-Schöneberg
+4304290491,convenience,Maxi Spätkauf,Friedrichshain-Kreuzberg
+4304633635,convenience,Späti Vape City,Mitte
+4304633809,convenience,Beste Späti,Mitte
+4311940492,convenience,Friese Tabakwaren,Mitte
+4314333203,supermarket,Bio Company,Pankow
+4317329218,supermarket,ez Supermarkt,Spandau
+4318605968,convenience,Spätkauf,Spandau
+4320871292,convenience,Absolut Spätkauf,Friedrichshain-Kreuzberg
+4320997490,convenience,Kiosk / Tabakwaren [+ DHL Paketshop],Friedrichshain-Kreuzberg
+4321019535,convenience,Spätkauf,Charlottenburg-Wilmersdorf
+4329431021,convenience,Umuts Spätshop,Friedrichshain-Kreuzberg
+4331556368,convenience,Aris Internet-Spätkauf & Presse,Charlottenburg-Wilmersdorf
+4336215193,convenience,Multi Shop II,Neukölln
+4339053529,convenience,Marhaba Supermarkt,Mitte
+4339053530,convenience,Mo's Spätkauf,Mitte
+4340695690,convenience,Papeterie Biesdorf,Marzahn-Hellersdorf
+4351511594,convenience,Contact Point,Mitte
+4351511606,convenience,Somali Bile Market,Mitte
+4351511613,convenience,Kiosk Deika,Mitte
+4351511616,convenience,Spätkauf,Mitte
+4377515806,convenience,Nishi’s Späti & Asia World,Tempelhof-Schöneberg
+4381394723,convenience,Afro Asia,Mitte
+4381394724,convenience,Afro Market,Mitte
+4381394733,convenience,Jamal Afro Shop,Mitte
+4381394738,convenience,Dein Spätzi,Mitte
+4396230903,convenience,,Mitte
+4396230907,convenience,Spätkauf - Café - Backshop,Mitte
+4409599066,convenience,Spätkauf 178,Neukölln
+4411267178,convenience,Spät Coffee,Charlottenburg-Wilmersdorf
+4412294194,convenience,DPD,Mitte
+4415604082,supermarket,Safrani,Charlottenburg-Wilmersdorf
+4419487707,supermarket,Calvin Discount,Mitte
+4427992984,convenience,Späti for you,Friedrichshain-Kreuzberg
+4428728829,convenience,All In One Shop,Mitte
+4433827990,convenience,,Pankow
+4434478716,supermarket,Bio Company,Marzahn-Hellersdorf
+4436482287,convenience,Alo Spätkauf,Mitte
+4436486384,convenience,Spätkauf,Mitte
+4436491041,convenience,Hit Market,Mitte
+4437587810,convenience,Späti 030,Mitte
+4439716023,convenience,,Mitte
+4440326607,convenience,Candy Shop,Spandau
+4448386320,convenience,,Reinickendorf
+4454150182,supermarket,AZZAM,Mitte
+4454932107,supermarket,Mix Markt,Spandau
+4502571354,convenience,Späti am Nolle,Tempelhof-Schöneberg
+4520970753,convenience,Kiosk,Friedrichshain-Kreuzberg
+4524893340,supermarket,Nadaf,Neukölln
+4524897429,convenience,El-Fi,Neukölln
+4533857105,convenience,Spätkauf,Friedrichshain-Kreuzberg
+4534097102,convenience,Kiez Shop,Friedrichshain-Kreuzberg
+4536095475,supermarket,Nahkauf,Pankow
+4537589639,supermarket,Sam Markt,Marzahn-Hellersdorf
+4539206648,convenience,Al-Usra Markt,Mitte
+4542090687,convenience,H&P Markt,Lichtenberg
+4542090688,convenience,,Lichtenberg
+4546753612,supermarket,Kaufland,Mitte
+4547088787,supermarket,Netto Marken-Discount,Charlottenburg-Wilmersdorf
+4547089200,supermarket,Eurogida,Charlottenburg-Wilmersdorf
+4552123091,convenience,Multishop @ Schloss,Charlottenburg-Wilmersdorf
+4553089244,supermarket,Edeka,Spandau
+4554002046,convenience,Emmas Markt,Charlottenburg-Wilmersdorf
+4556060726,convenience,,Steglitz-Zehlendorf
+4558075794,supermarket,Balkan Šop-Ilić,Charlottenburg-Wilmersdorf
+4558385311,convenience,ESEN,Mitte
+4567083814,convenience,Spätkauf,Steglitz-Zehlendorf
+4589778490,convenience,Lial,Lichtenberg
+4593021190,convenience,Wald Kiosk,Mitte
+4611035325,convenience,Kiosk,Neukölln
+4626472750,supermarket,Eurogida,Reinickendorf
+4630466564,supermarket,Edeka,Reinickendorf
+4632214719,convenience,Metropol Spätkauf,Friedrichshain-Kreuzberg
+4639783993,convenience,Lebensmittel Markt,Treptow-Köpenick
+4641736546,convenience,Mini Markt,Reinickendorf
+4641736547,convenience,Mini Markt,Reinickendorf
+4642493362,convenience,Freundlicher Kiosk,Mitte
+4666096208,supermarket,Kernkraft - Rund um die Nuss,Friedrichshain-Kreuzberg
+4672691085,convenience,PrivatKoch.berlin,Friedrichshain-Kreuzberg
+4672835104,convenience,mini Getränkemarkt Tabakwaren,Friedrichshain-Kreuzberg
+4675037065,supermarket,Rewe,Charlottenburg-Wilmersdorf
+4686702513,convenience,Spätkauf,Mitte
+4688178795,supermarket,Alscham,Neukölln
+4689341990,convenience,Kanki-Shop,Neukölln
+4693291602,supermarket,Al Madina,Neukölln
+4693388095,convenience,Spätkauf,Mitte
+4698884701,convenience,Asia Mini Market,Treptow-Köpenick
+4709611465,convenience,Liebe Asia,Steglitz-Zehlendorf
+4712129081,convenience,1000 kleine Dinge,Treptow-Köpenick
+4712129084,convenience,Q&T Sparland,Treptow-Köpenick
+4712129085,convenience,Kiosk,Treptow-Köpenick
+4741895910,supermarket,Denns BioMarkt,Pankow
+4741998242,supermarket,Eurogida,Neukölln
+4761147061,supermarket,Rewe,Lichtenberg
+4761858224,supermarket,Alnatura,Mitte
+4766133866,supermarket,Supermarkt,Tempelhof-Schöneberg
+4770967056,supermarket,Netto Marken-Discount,Spandau
+4774716422,convenience,Getränkepoint,Mitte
+4775130216,convenience,Kant123,Charlottenburg-Wilmersdorf
+4778473121,supermarket,Rewe,Pankow
+4783313906,convenience,Spätkauf,Mitte
+4787095825,supermarket,Lidl,Pankow
+4789006622,convenience,Elfbar,Charlottenburg-Wilmersdorf
+4789968670,convenience,Späti,Mitte
+4791429237,convenience,Asia Might,Pankow
+4799571388,convenience,Souvenir & more,Mitte
+4804539521,supermarket,Bio Company,Charlottenburg-Wilmersdorf
+4809139807,supermarket,Reformhaus Bagheri,Charlottenburg-Wilmersdorf
+4809992561,convenience,Wollank Minimarket,Pankow
+4821450686,convenience,Kiosk,Treptow-Köpenick
+4839177786,convenience,Am Akazien Spätkauf,Tempelhof-Schöneberg
+4846024710,convenience,Späti 63,Lichtenberg
+4848074537,supermarket,Edeka,Steglitz-Zehlendorf
+4868088443,supermarket,Netto,Marzahn-Hellersdorf
+4873598277,supermarket,Netto Marken-Discount,Spandau
+4874345415,convenience,M99 - Gemischtwarenladen für Revolutionsbedarf,Friedrichshain-Kreuzberg
+4879044506,convenience,Bundeskiosk,Charlottenburg-Wilmersdorf
+4880219449,convenience,Sengel's Eck Spätkauf,Lichtenberg
+4881993956,convenience,Gula Sor,Friedrichshain-Kreuzberg
+4887801413,convenience,Friedel Kiosk,Neukölln
+4889196428,convenience,Spätkauf,Friedrichshain-Kreuzberg
+4889866554,convenience,Spätkauf,Lichtenberg
+4892038733,supermarket,Edeka,Mitte
+4902369112,convenience,Spätkauf,Friedrichshain-Kreuzberg
+4907995176,convenience,md Mein Markt,Friedrichshain-Kreuzberg
+4908049915,convenience,Spätkauf 24h,Friedrichshain-Kreuzberg
+4920773047,convenience,I Love Späti,Friedrichshain-Kreuzberg
+4934281654,supermarket,Netto Marken-Discount,Spandau
+4938816056,convenience,Erdbär,Pankow
+4944997005,supermarket,Tugra Gida,Tempelhof-Schöneberg
+4965896087,convenience,u Zosi – Polnische Delikatessen,Mitte
+4970236429,convenience,Kiezladen,Friedrichshain-Kreuzberg
+4995415654,supermarket,Alnatura,Charlottenburg-Wilmersdorf
+5008946464,convenience,Loki Regional Lokal,Steglitz-Zehlendorf
+5010062816,supermarket,Reformhaus Demski,Reinickendorf
+5014501124,supermarket,Family Markt,Spandau
+5014542324,convenience,Kiosk 65,Spandau
+5016416505,convenience,REWE To Go,Mitte
+5032732330,convenience,BG MN Market Capris,Mitte
+5034396389,supermarket,El-Fi Supermarkt,Friedrichshain-Kreuzberg
+5043097053,convenience,Spätkauf,Friedrichshain-Kreuzberg
+5061136924,convenience,EFE Backshop,Neukölln
+5073653615,convenience,Lebensmittel - Getränke,Lichtenberg
+5077058193,supermarket,Mitte Meer,Pankow
+5089978455,convenience,Herr Buschmann - Alles in BIO,Pankow
+5111954943,convenience,Schwälmer Stube,Tempelhof-Schöneberg
+5132524521,convenience,Naturkost Grünau,Treptow-Köpenick
+5142881719,convenience,Spätkauf 06,Tempelhof-Schöneberg
+5154083340,convenience,H&E Spätkauf,Lichtenberg
+5167689747,convenience,The Market,Tempelhof-Schöneberg
+5191728946,convenience,Yasmin,Spandau
+5191729396,convenience,Supermarkt Spandau,Spandau
+5193755040,convenience,Spätkauf 80,Mitte
+5211079183,supermarket,Aldi Nord,Tempelhof-Schöneberg
+5223291544,convenience,Konsum Kutte,Pankow
+5223291550,convenience,CITY KIOSK,Pankow
+5224864431,supermarket,Aldi Nord,Mitte
+5226545175,convenience,Bollywood Mini Market,Mitte
+5239619469,convenience,Potsdamer Getränke,Tempelhof-Schöneberg
+5246874169,convenience,Späti 24,Friedrichshain-Kreuzberg
+5248627028,convenience,Osteuropäische Spezialitäten,Mitte
+5248627030,convenience,Asiatische Lebensmittel,Mitte
+5250090818,convenience,Inn’s Eck,Tempelhof-Schöneberg
+5255259068,supermarket,Rewe,Pankow
+5299559824,convenience,All in One Shop,Charlottenburg-Wilmersdorf
+5308698871,supermarket,Maya d‘Afrique,Lichtenberg
+5322104714,supermarket,Edeka,Spandau
+5329414776,convenience,Mitte Clock,Mitte
+5331770244,supermarket,Alnatura,Reinickendorf
+5340487003,convenience,Night Shop Amir,Mitte
+5346650984,convenience,Spätkauf Steglitz,Steglitz-Zehlendorf
+5351286162,convenience,Tony's Kiosk,Pankow
+5352674977,convenience,Spätkauf 36,Friedrichshain-Kreuzberg
+5363333353,convenience,Tabak & Getränke Shop,Charlottenburg-Wilmersdorf
+5377794500,supermarket,Bereket Market,Tempelhof-Schöneberg
+5403962648,convenience,Bornholmer Späti,Pankow
+5424941701,convenience,jungenspäti,Tempelhof-Schöneberg
+5424941706,convenience,hauptstadt späti,Tempelhof-Schöneberg
+5426133815,supermarket,Edeka,Tempelhof-Schöneberg
+5429627821,convenience,Reoat,Steglitz-Zehlendorf
+5431718439,supermarket,Netto Marken-Discount,Friedrichshain-Kreuzberg
+5471841985,convenience,REWE To Go,Mitte
+5486308621,convenience,,Friedrichshain-Kreuzberg
+5489585701,convenience,Wrangel Shop,Friedrichshain-Kreuzberg
+5502001883,convenience,Späti Kreuzberg,Friedrichshain-Kreuzberg
+5503456919,convenience,Trinkbar Spätkauf,Friedrichshain-Kreuzberg
+5505144606,supermarket,Edeka,Charlottenburg-Wilmersdorf
+5507711302,supermarket,Denns BioMarkt,Neukölln
+5528648737,convenience,AZ Minimarkt,Mitte
+5545056560,supermarket,Bio Company,Friedrichshain-Kreuzberg
+5548671621,convenience,Späti 030,Friedrichshain-Kreuzberg
+5548816495,convenience,Late Night Spätkauf68,Mitte
+5562843821,supermarket,Europa Markt,Charlottenburg-Wilmersdorf
+5569263931,convenience,Minimarkt Grenzeshop,Mitte
+5571881938,convenience,Spätkauf Kopal,Tempelhof-Schöneberg
+5573599276,convenience,Molly's Späti,Pankow
+5578988343,supermarket,Vinh-Loi Asien-Supermarkt,Tempelhof-Schöneberg
+5582920980,convenience,Call&More,Friedrichshain-Kreuzberg
+5582920981,convenience,Spätkauf 54,Friedrichshain-Kreuzberg
+5587090931,convenience,Vitaminchen,Tempelhof-Schöneberg
+5613723540,convenience,Viktoria Späti,Friedrichshain-Kreuzberg
+5618092635,supermarket,Netto,Pankow
+5627611219,convenience,,Friedrichshain-Kreuzberg
+5630437213,convenience,Eddi's Späti,Charlottenburg-Wilmersdorf
+5632343912,convenience,Bürkner 7/24,Neukölln
+5641834846,convenience,Cocos Asiamarkt,Friedrichshain-Kreuzberg
+5641834848,convenience,Daye Spätkauf,Friedrichshain-Kreuzberg
+5648395321,convenience,Trinkstelle,Mitte
+5716675886,convenience,Der Sache Wegen,Pankow
+5717151780,supermarket,Alnatura,Spandau
+5754927460,convenience,Back & Späti am Theo,Charlottenburg-Wilmersdorf
+5754956329,convenience,Yellow Spätkauf,Charlottenburg-Wilmersdorf
+5775149492,convenience,Späti 4 You,Tempelhof-Schöneberg
+5782598629,convenience,Ro-Markt,Spandau
+5785097564,supermarket,Go Asia,Mitte
+5785203531,convenience,Kiez Eck,Pankow
+5796921742,convenience,Demski,Charlottenburg-Wilmersdorf
+5797945753,supermarket,Kefan,Lichtenberg
+5806630454,convenience,Asia-Markt,Pankow
+5807513622,convenience,Mira Food Store,Neukölln
+5810887817,convenience,Aleppo Market,Tempelhof-Schöneberg
+5813033922,convenience,Spätkauf / Postshop,Mitte
+5817249360,supermarket,Can Market,Steglitz-Zehlendorf
+5820186154,supermarket,Chau A Hoang Dic,Lichtenberg
+5820609154,convenience,Mini-Markt,Mitte
+5835803818,supermarket,Rewe,Marzahn-Hellersdorf
+5858572252,convenience,Trust Simon,Friedrichshain-Kreuzberg
+5885018033,convenience,SpätShop,Charlottenburg-Wilmersdorf
+5887756717,supermarket,El-Fi Supermarket,Mitte
+5889885346,convenience,Spätshop,Charlottenburg-Wilmersdorf
+5891717533,supermarket,LPG BioMarkt,Friedrichshain-Kreuzberg
+5907281654,supermarket,Nahkauf,Reinickendorf
+5908587153,convenience,MK Spätshop,Mitte
+5908587155,convenience,M.K. Spätshop,Mitte
+5913018250,convenience,Heimgetränke,Mitte
+5913018255,convenience,24-Seven Market,Mitte
+5923190751,convenience,Bäckerei Spätkauf,Mitte
+5943512628,supermarket,Netto Marken-Discount,Pankow
+5957289546,convenience,Fresh Prince,Friedrichshain-Kreuzberg
+5969997511,supermarket,Lidl,Charlottenburg-Wilmersdorf
+5986842514,supermarket,Rewe,Tempelhof-Schöneberg
+5991258686,supermarket,Netto Marken-Discount,Lichtenberg
+5998109885,convenience,Asia-Markt,Pankow
+6005003081,convenience,Sirplus,Friedrichshain-Kreuzberg
+6024482762,supermarket,Rewe,Pankow
+6030378239,supermarket,Go Asia,Mitte
+6032523127,supermarket,Aldi Nord,Friedrichshain-Kreuzberg
+6042233508,convenience,Bella Späti,Friedrichshain-Kreuzberg
+6045901671,supermarket,Rewe,Charlottenburg-Wilmersdorf
+6055317346,supermarket,Golden Ilakkya Asia,Tempelhof-Schöneberg
+6069060641,supermarket,Bio Company,Friedrichshain-Kreuzberg
+6073186260,convenience,Back Shop,Friedrichshain-Kreuzberg
+6078916023,supermarket,Aldi Nord,Neukölln
+6079651843,supermarket,Penny,Friedrichshain-Kreuzberg
+6083287708,convenience,All in one Shop,Neukölln
+6088939377,supermarket,AES Shop,Pankow
+6113203122,supermarket,Nahkauf,Reinickendorf
+6124908036,convenience,Economat,Mitte
+6131114962,supermarket,Denns BioMarkt,Mitte
+6135203776,convenience,,Mitte
+6135203779,convenience,Spätkauf,Mitte
+6146723586,supermarket,Rewe,Mitte
+6148457828,supermarket,Netto Marken-Discount,Neukölln
+6157289423,convenience,Lotto,Reinickendorf
+6157289433,convenience,Cafe All in one,Reinickendorf
+6157289437,convenience,Spätkauf Duki,Reinickendorf
+6167488714,supermarket,Bio Company,Lichtenberg
+6192424377,supermarket,Die Erbsenzählerei - Gutes unverpackt,Tempelhof-Schöneberg
+6221609397,convenience,25 h shop,Friedrichshain-Kreuzberg
+6223462329,convenience,Taha Minimarkt Spätkauf,Neukölln
+6258659482,supermarket,Denns BioMarkt,Pankow
+6264712200,convenience,Bärlin Shop,Charlottenburg-Wilmersdorf
+6273394390,supermarket,Denns BioMarkt,Mitte
+6273463430,supermarket,Aldi Nord,Reinickendorf
+6274765726,convenience,The Market,Charlottenburg-Wilmersdorf
+6277944473,supermarket,Edeka,Lichtenberg
+6279431121,convenience,Zora,Pankow
+6284246624,convenience,25hours,Charlottenburg-Wilmersdorf
+6284510342,convenience,City Spätkauf,Steglitz-Zehlendorf
+6289113659,convenience,Naz Spätkauf,Neukölln
+6289209485,convenience,Glückskäfer,Tempelhof-Schöneberg
+6297137063,convenience,Max & Moritz,Pankow
+6300743444,convenience,Späti & Backshop 90,Friedrichshain-Kreuzberg
+6316591591,convenience,Multicafe,Neukölln
+6316591610,convenience,Körner Spätkauf,Neukölln
+6331736857,convenience,Günes Spätkauf,Neukölln
+6353225400,convenience,Bundesmarkt,Charlottenburg-Wilmersdorf
+6362759639,supermarket,Sheriffs Beef nah & frisch,Charlottenburg-Wilmersdorf
+6382773513,supermarket,R-Markt,Lichtenberg
+6402635126,supermarket,Penny,Treptow-Köpenick
+6405908039,supermarket,Edeka,Neukölln
+6418054532,convenience,Dream Shop,Marzahn-Hellersdorf
+6418619229,supermarket,Mitte Meer,Charlottenburg-Wilmersdorf
+6430624973,convenience,Spätkauf &,Mitte
+6457639384,convenience,Baris-Ta,Friedrichshain-Kreuzberg
+6464021199,convenience,Hao Hao,Friedrichshain-Kreuzberg
+6467627416,convenience,Getränke Shop Spätkauf,Steglitz-Zehlendorf
+6467834786,convenience,Seydo's Back n Späti,Reinickendorf
+6480348199,convenience,Bulgarische Lebensmittel,Mitte
+6494495186,supermarket,Nahkauf,Steglitz-Zehlendorf
+6501199795,convenience,Schillerspätkauf,Charlottenburg-Wilmersdorf
+6508696685,supermarket,Habibi,Mitte
+6532305042,convenience,Junior's Spätkauf,Mitte
+6532305047,convenience,Monsieur Ebeny Africa Market,Mitte
+6535253437,supermarket,Go Asia,Charlottenburg-Wilmersdorf
+6535295939,supermarket,Özgür Market,Spandau
+6539684111,supermarket,Rewe,Reinickendorf
+6540660464,convenience,Sp@tkauf,Charlottenburg-Wilmersdorf
+6548214376,convenience,Bis Späti,Pankow
+6569710892,convenience,Jiby,Mitte
+6570389927,convenience,Yusufs Späti,Mitte
+6571876492,convenience,Spätshop Perleberger Straße,Mitte
+6580040823,convenience,frugibus,Neukölln
+6581421551,convenience,Champa Center,Neukölln
+6593074839,convenience,Minimarkt,Steglitz-Zehlendorf
+6595730361,supermarket,Edeka,Pankow
+6596706590,convenience,Von morgens bis Späti,Mitte
+6596977798,convenience,Spätkauf Gönül,Mitte
+6632057685,convenience,Posty,Mitte
+6635160123,supermarket,Dadly,Mitte
+6638517570,convenience,Ce Ba Supermarket,Friedrichshain-Kreuzberg
+6638539748,convenience,City Spätkauf Mini Markt,Friedrichshain-Kreuzberg
+6653396111,supermarket,Bio Company,Neukölln
+6695121386,convenience,Som Afro Shop,Mitte
+6700773085,convenience,Tante Emma Laden,Mitte
+6709895166,convenience,Berliner Späti,Pankow
+6739388160,convenience,Night Shop Richi,Charlottenburg-Wilmersdorf
+6744258498,convenience,REWE To Go,Charlottenburg-Wilmersdorf
+6754031358,supermarket,Netto Marken-Discount,Mitte
+6757978245,convenience,Spar,Charlottenburg-Wilmersdorf
+6761500187,convenience,Kiosk & Backshop,Mitte
+6766866985,supermarket,Elmas,Mitte
+6783674441,supermarket,Lidl,Friedrichshain-Kreuzberg
+6783961355,convenience,latenight shop,Neukölln
+6795294506,convenience,Kiosk,Pankow
+6808350137,supermarket,Edeka,Mitte
+6825107608,convenience,Spätkauf,Tempelhof-Schöneberg
+6846691466,convenience,REWE To Go,Mitte
+6848902763,supermarket,Go Asia,Steglitz-Zehlendorf
+6868834335,convenience,24-Seven Market,Mitte
+6895753974,supermarket,Denns BioMarkt,Friedrichshain-Kreuzberg
+6898619036,supermarket,Denns BioMarkt,Steglitz-Zehlendorf
+6927919632,convenience,Kiosk 47,Lichtenberg
+6932885261,convenience,P71,Mitte
+6932885264,convenience,Berlin - Tag & Nacht Spätkauf,Mitte
+6938259809,convenience,Drink Shop,Friedrichshain-Kreuzberg
+6943989025,supermarket,Aldi Nord,Pankow
+6949145452,convenience,Spice Village International Supermarkt,Tempelhof-Schöneberg
+6988372297,supermarket,Adalat,Neukölln
+7013229041,supermarket,Lidl,Steglitz-Zehlendorf
+7025879081,convenience,Central Food & Getränkemarkt,Pankow
+7027141484,supermarket,Bio Company,Charlottenburg-Wilmersdorf
+7053084877,convenience,Späti by Sticky,Mitte
+7088081085,supermarket,Al-Rayan Market,Neukölln
+7090511500,supermarket,Rewe,Lichtenberg
+7122918327,convenience,Latenight Shop Tor,Pankow
+7127961262,supermarket,Al Schark,Mitte
+7132010678,convenience,REWE To Go,Friedrichshain-Kreuzberg
+7143783086,convenience,Graefe Kiez Späti,Friedrichshain-Kreuzberg
+7152122818,convenience,Back & Tabak Shop,Friedrichshain-Kreuzberg
+7195094855,convenience,Tante Emma Laden,Lichtenberg
+7200854537,supermarket,Kartar Food,Charlottenburg-Wilmersdorf
+7229104069,convenience,Spätkauf,Neukölln
+7233815683,convenience,Duden Spätkauf,Friedrichshain-Kreuzberg
+7237064969,convenience,Asia Mekong,Pankow
+7238456632,convenience,Back & Tabak,Tempelhof-Schöneberg
+7239671331,convenience,GOP Market,Neukölln
+7243023877,convenience,Spätamin Market,Friedrichshain-Kreuzberg
+7243603338,supermarket,Bio Company,Tempelhof-Schöneberg
+7244287151,convenience,Korkmazlar Shop (Day & Night Shop),Friedrichshain-Kreuzberg
+7249782644,supermarket,Spreewald Müller,Pankow
+7249782646,supermarket,Centro Italia,Pankow
+7252363283,convenience,G-K Kiosk,Neukölln
+7252377714,convenience,,Friedrichshain-Kreuzberg
+7253103663,convenience,Späti 70,Neukölln
+7253123115,convenience,Yörem Baklava,Neukölln
+7260706585,convenience,Fair unverpackt,Charlottenburg-Wilmersdorf
+7261229893,convenience,lieberspätiealsnie!,Neukölln
+7273899887,convenience,JaDilo,Friedrichshain-Kreuzberg
+7281046460,convenience,Spätkauf,Pankow
+7287775932,supermarket,Bento & Bibim,Pankow
+7289003922,convenience,La Bodega,Pankow
+7291373630,convenience,Grüne Meile,Pankow
+7292198182,convenience,Suti Asia Markt,Pankow
+7296525277,convenience,Spätkauf Olive,Friedrichshain-Kreuzberg
+7296855673,convenience,Time to Shop,Reinickendorf
+7308353335,supermarket,HIT,Tempelhof-Schöneberg
+7308566114,convenience,Asialebensmittel,Pankow
+7310117371,convenience,Dicke Schwester Späti,Pankow
+7310691228,convenience,Internetcafe,Pankow
+7331366121,convenience,Firat Spätkauf,Friedrichshain-Kreuzberg
+7347092785,convenience,#SPAETIstories,Neukölln
+7353865378,convenience,Grünschnabel,Tempelhof-Schöneberg
+7399471666,convenience,Kiosk Shop,Charlottenburg-Wilmersdorf
+7401377653,supermarket,Denns BioMarkt,Pankow
+7476846914,convenience,Kiosk,Treptow-Köpenick
+7526958135,convenience,Supermarkt Tabarak,Spandau
+7533520606,convenience,Beron Market,Mitte
+7541757198,convenience,Späti Bro,Friedrichshain-Kreuzberg
+7590570269,convenience,Hane,Friedrichshain-Kreuzberg
+7598149826,convenience,Romania Markt,Tempelhof-Schöneberg
+7598895276,convenience,dein Markt,Tempelhof-Schöneberg
+7612272366,convenience,Eko Market,Mitte
+7619972077,convenience,Daily Shop,Neukölln
+7627025801,convenience,Multishop Eisenkralle,Mitte
+7650143968,convenience,Back Shop,Neukölln
+7658861472,supermarket,Edeka,Friedrichshain-Kreuzberg
+7660503822,convenience,Späti 4 You,Charlottenburg-Wilmersdorf
+7682218085,convenience,(hub)convenience,Mitte
+7709526506,convenience,Kiez Shop,Lichtenberg
+7710976602,convenience,Backshop,Mitte
+7728924601,convenience,Jülicher Minimarkt,Mitte
+7734882729,supermarket,Lidl,Tempelhof-Schöneberg
+7749865515,convenience,Berlinshop,Mitte
+7761726675,convenience,Arino Spätkauf,Mitte
+7764085885,convenience,Adriano & Rach,Mitte
+7764085985,convenience,,Mitte
+7767847100,convenience,Spät Shop,Charlottenburg-Wilmersdorf
+7773607314,convenience,Afroshop Casa-Tropical,Mitte
+7775194172,convenience,Spätkauf 25,Friedrichshain-Kreuzberg
+7797154083,convenience,Spätkauf,Friedrichshain-Kreuzberg
+7798400776,convenience,Berliner Kiosk,Charlottenburg-Wilmersdorf
+7804824563,convenience,Lädchen im sunpark,Neukölln
+7821177801,supermarket,LPG Naturkost,Charlottenburg-Wilmersdorf
+7867810046,convenience,Lebensmittel Getränke-Obst-Gemüse,Pankow
+7877976455,convenience,Weltladen,Mitte
+7902888554,convenience,,Friedrichshain-Kreuzberg
+7910629136,supermarket,Rewe,Lichtenberg
+7922093272,supermarket,Go Asia,Charlottenburg-Wilmersdorf
+7946062409,supermarket,Aldi Nord,Charlottenburg-Wilmersdorf
+7948555755,convenience,Asia-Shop,Marzahn-Hellersdorf
+7951876010,convenience,Smoke Drink,Friedrichshain-Kreuzberg
+8023092338,convenience,Grimm Shop,Friedrichshain-Kreuzberg
+8039726233,convenience,Spätshop,Charlottenburg-Wilmersdorf
+8064523777,supermarket,Rewe,Marzahn-Hellersdorf
+8077217717,convenience,Black Rose Spätkauf & Backshop,Charlottenburg-Wilmersdorf
+8095094744,convenience,Späti21,Neukölln
+8095094763,convenience,Afro Shop - Tropical Markt,Neukölln
+8112305468,supermarket,Denns BioMarkt,Friedrichshain-Kreuzberg
+8120989342,supermarket,Bio Company,Steglitz-Zehlendorf
+8126649023,convenience,Backshop & Kiosk,Neukölln
+8165308848,convenience,Spätkauf 63,Treptow-Köpenick
+8177206746,convenience,The 25 Hours Store,Steglitz-Zehlendorf
+8205928789,convenience,Damaschke Shop,Charlottenburg-Wilmersdorf
+8222300375,convenience,Ährensache,Tempelhof-Schöneberg
+8223127022,convenience,city Market,Tempelhof-Schöneberg
+8245997132,convenience,REWE To Go,Charlottenburg-Wilmersdorf
+8255148508,convenience,Juvit Natur,Lichtenberg
+8257529782,convenience,Balkan Minimarkt EU 2,Charlottenburg-Wilmersdorf
+8257529783,convenience,Balkan Minimarkt EU 2,Charlottenburg-Wilmersdorf
+8260370867,supermarket,Rewe,Neukölln
+8264923018,convenience,Spätkauf am Nachodeck,Charlottenburg-Wilmersdorf
+8278396118,supermarket,Rewe,Pankow
+8281283699,convenience,Aral,Steglitz-Zehlendorf
+8285839578,convenience,Späti,Reinickendorf
+8290426019,convenience,Kreuzberger,Friedrichshain-Kreuzberg
+8290426023,convenience,Büdchen,Friedrichshain-Kreuzberg
+8290426028,convenience,Späti 36,Friedrichshain-Kreuzberg
+8307364241,convenience,Sapphire Shisha Store,Mitte
+8319654403,supermarket,BOLU,Reinickendorf
+8320408698,convenience,Kiosk Backshop Tunc,Neukölln
+8320782399,convenience,Huppiduppi Spätkauf,Spandau
+8323288146,convenience,Kiosk mit Lotto,Neukölln
+8327300784,supermarket,Supercoop Friedenau,Tempelhof-Schöneberg
+8333748450,convenience,avec,Mitte
+8367158861,supermarket,Rewe,Mitte
+8376407522,supermarket,Rewe,Charlottenburg-Wilmersdorf
+8389925453,convenience,Spätkauf,Charlottenburg-Wilmersdorf
+8398386453,convenience,Hem,Pankow
+8413213041,convenience,Spar,Treptow-Köpenick
+8432385311,convenience,Spätkauf,Reinickendorf
+8437854118,convenience,Spätkauf Silbereck,Neukölln
+8459440164,supermarket,Nova,Lichtenberg
+8478519167,convenience,Total,Marzahn-Hellersdorf
+8483279509,convenience,Total,Steglitz-Zehlendorf
+8499326127,supermarket,ALDI Nord,Charlottenburg-Wilmersdorf
+8504888827,supermarket,Athi Devi Asia & Afro Supermarkt,Neukölln
+8516433535,convenience,Spätkauf,Mitte
+8573099104,supermarket,Denns BioMarkt,Mitte
+8588995991,convenience,Shell,Mitte
+8622320265,convenience,Alan,Charlottenburg-Wilmersdorf
+8626109342,supermarket,Özen Kardeşler,Charlottenburg-Wilmersdorf
+8629566328,convenience,Ege's Minimarkt,Charlottenburg-Wilmersdorf
+8637878902,supermarket,Denns BioMarkt,Tempelhof-Schöneberg
+8686629766,convenience,"Obst, Gemüse, Getränke",Lichtenberg
+8693899527,supermarket,Edeka,Mitte
+8728828814,convenience,Spätkauf,Reinickendorf
+8735608879,convenience,The Market,Charlottenburg-Wilmersdorf
+8735688397,convenience,Spätkauf 59,Charlottenburg-Wilmersdorf
+8759425992,convenience,Kivo's Back & Kiezshop,Mitte
+8766255537,convenience,Tommy's Minilädchen,Treptow-Köpenick
+8766255543,convenience,Tuans Späti,Treptow-Köpenick
+8775512439,convenience,Oriental Shop,Neukölln
+8775512441,convenience,Marx shop 12,Neukölln
+8783823473,convenience,Späti,Friedrichshain-Kreuzberg
+8825296305,supermarket,Edeka,Friedrichshain-Kreuzberg
+8829476449,convenience,Asia 9,Lichtenberg
+8833770016,convenience,Nishi's Späti & Asia World,Steglitz-Zehlendorf
+8833792861,convenience,Ayoob Market,Steglitz-Zehlendorf
+8843245753,convenience,,Mitte
+8859808623,supermarket,AlKaiser,Pankow
+8880479836,convenience,avec,Pankow
+8890286247,convenience,Späti 113,Mitte
+8896048660,convenience,Back- und Getränkeshop Yasar,Mitte
+8913626619,supermarket,Einkaufsmarkt,Treptow-Köpenick
+8918782091,convenience,L5 Späti,Neukölln
+8919248466,supermarket,Kosher Daily Markt,Charlottenburg-Wilmersdorf
+8922495217,supermarket,Shiva Shop - Ayurveda Produkte,Charlottenburg-Wilmersdorf
+8952325667,convenience,Spätkauf,Tempelhof-Schöneberg
+8960303401,supermarket,Zora Supermarket,Neukölln
+8989690899,convenience,Ronya Minimarkt Spätkauf,Tempelhof-Schöneberg
+9015007575,convenience,Le prunier,Mitte
+9018077984,supermarket,Rewe,Reinickendorf
+9045204695,supermarket,Edeka,Mitte
+9051713158,convenience,Spätkauf & Back Shop,Tempelhof-Schöneberg
+9073418329,convenience,Minimarkt,Pankow
+9073418330,convenience,Mini Markt,Pankow
+9073418332,convenience,Späti to go,Pankow
+9073606224,convenience,Kany Getränke,Pankow
+9073812247,convenience,Spätkauf,Pankow
+9073823860,convenience,Bäckerei & Cafe - Leo,Pankow
+9077238488,convenience,Baba Späti II,Friedrichshain-Kreuzberg
+9079425217,convenience,Nie Spät,Neukölln
+9091314041,convenience,Minimarket Bulgaria,Mitte
+9097623441,convenience,Магазин Родина,Neukölln
+9114794715,convenience,,Neukölln
+9123971589,supermarket,Alnatura,Friedrichshain-Kreuzberg
+9145188049,convenience,Schwedtiii Späti,Pankow
+9154787137,supermarket,Edeka,Mitte
+9166121509,convenience,Spätkauf,Pankow
+9167471817,supermarket,Rewe,Mitte
+9178061413,convenience,Ak Spätshop,Charlottenburg-Wilmersdorf
+9198286166,convenience,Spätkauf,Mitte
+9237900833,convenience,Dein Späti,Friedrichshain-Kreuzberg
+9262040839,convenience,Spätkauf Sunside,Mitte
+9264363463,convenience,REWE To Go,Steglitz-Zehlendorf
+9268122917,supermarket,Edeka,Charlottenburg-Wilmersdorf
+9275773996,supermarket,Penny,Marzahn-Hellersdorf
+9286853352,convenience,Britzer Spätkauf,Neukölln
+9286872873,convenience,Telewelt,Mitte
+9293399680,convenience,Weltladen Spandau,Spandau
+9294315110,supermarket,Rewe,Neukölln
+9298567404,convenience,Kebe,Steglitz-Zehlendorf
+9320920749,supermarket,Edeka,Reinickendorf
+9350697582,supermarket,Cocos Asia,Friedrichshain-Kreuzberg
+9355733804,convenience,Alan Späti,Lichtenberg
+9380210013,supermarket,Robinhood.store,Neukölln
+9405719996,supermarket,Denns BioMarkt,Pankow
+9410449829,convenience,DMX Shop,Friedrichshain-Kreuzberg
+9420708664,convenience,,Pankow
+9421237667,convenience,Spätkauf,Tempelhof-Schöneberg
+9421237669,convenience,Späti Wunderlampe,Tempelhof-Schöneberg
+9423507588,convenience,Flink,Pankow
+9431768938,convenience,Helin Spätkauf,Pankow
+9436615201,convenience,,Pankow
+9442262038,convenience,REWE To Go,Mitte
+9451056868,supermarket,Zora,Friedrichshain-Kreuzberg
+9458740130,convenience,Offiziell Berlin Späti,Tempelhof-Schöneberg
+9461313721,convenience,Klemke Kiosk,Reinickendorf
+9482041531,convenience,Sp*ti Kiezladen,Neukölln
+9492707050,supermarket,Denns BioMarkt,Friedrichshain-Kreuzberg
+9530161751,supermarket,Exo Markt Afroshop,Reinickendorf
+9531153631,supermarket,Firangi,Treptow-Köpenick
+9550624125,supermarket,Edeka,Tempelhof-Schöneberg
+9561434407,supermarket,Edeka,Charlottenburg-Wilmersdorf
+9609536118,convenience,Chawla Store Kiosk,Charlottenburg-Wilmersdorf
+9645174963,supermarket,Penny,Tempelhof-Schöneberg
+9651437284,convenience,u Zosi - Filialie Nr. 2,Spandau
+9655515803,convenience,Feurig Späti,Tempelhof-Schöneberg
+9657884217,convenience,SpeedySpäti,Tempelhof-Schöneberg
+9668647516,convenience,Karl's manufakturen MARKT,Treptow-Köpenick
+9675677189,convenience,Unser Kaufmann,Reinickendorf
+9710866805,convenience,Rewands Mini Market,Neukölln
+9762108276,convenience,Night Shop,Charlottenburg-Wilmersdorf
+9776537534,supermarket,Nahkauf,Lichtenberg
+9794360171,supermarket,Asia-Markt,Charlottenburg-Wilmersdorf
+9794512254,convenience,Herat Markt,Steglitz-Zehlendorf
+9797339414,supermarket,Ledo,Marzahn-Hellersdorf
+9797339523,convenience,Syriana Halal Supermarket,Lichtenberg
+9798282713,supermarket,Aldi Nord,Mitte
+9815364428,convenience,Spätkauf Kaffee & Kuchen,Tempelhof-Schöneberg
+9823829854,convenience,Flip Flop,Mitte
+9846839540,convenience,Cankat Späti,Friedrichshain-Kreuzberg
+9851080877,convenience,Alamir,Mitte
+9881679117,supermarket,EDEKA,Tempelhof-Schöneberg
+9896641262,supermarket,Asia Markt Kim-Chi,Treptow-Köpenick
+9899362016,supermarket,World Exotic Foods,Lichtenberg
+9899393717,supermarket,World Exotic Fruits,Lichtenberg
+9917944555,convenience,Kiezladen Wilhelmsruh,Pankow
+9929107284,convenience,Spätkauf 222 Tempelhof,Tempelhof-Schöneberg
+9929733280,supermarket,Lidl,Friedrichshain-Kreuzberg
+9937044800,convenience,3 Brüder - Feinmarkt,Mitte
+9963977597,convenience,Botan Shop,Pankow
+9982099019,convenience,Schätzchen,Pankow
+10003644032,convenience,Day-n-night Späti,Mitte
+10015418517,convenience,Späti am Leopold,Mitte
+10015764560,convenience,The Winsy Späti,Pankow
+10029073665,convenience,Bangla basar,Mitte
+10035647561,convenience,Star Mini Market,Pankow
+10035799726,convenience,Mate Mate Spätshop,Pankow
+10035842243,convenience,Multishop,Pankow
+10035890556,convenience,meinspätkauf.de,Pankow
+10035991556,supermarket,Edeka,Pankow
+10045257317,convenience,Ari Mini Markt,Pankow
+10046858846,supermarket,REWE,Tempelhof-Schöneberg
+10053826429,convenience,Yonkel Ork,Pankow
+10057200163,supermarket,Edeka,Steglitz-Zehlendorf
+10061362362,convenience,MUCA Kiosk,Treptow-Köpenick
+10074966372,convenience,Erna,Pankow
+10075119373,convenience,Ali Baba Späti,Pankow
+10078364349,convenience,La Neamtu,Mitte
+10080410456,convenience,Kaya.P,Mitte
+10080485097,convenience,Ganesa Spätkauf,Friedrichshain-Kreuzberg
+10098812512,convenience,REWE To Go,Tempelhof-Schöneberg
+10103240876,convenience,Hellersdorfer Minimarkt,Marzahn-Hellersdorf
+10106683990,convenience,BBK Backshop,Friedrichshain-Kreuzberg
+10106683991,convenience,Berk's Backshop,Friedrichshain-Kreuzberg
+10111578842,convenience,Papa Arley,Friedrichshain-Kreuzberg
+10113359153,supermarket,Edeka,Tempelhof-Schöneberg
+10124884263,convenience,Kiez Kiosk Späti,Tempelhof-Schöneberg
+10128949517,convenience,Nil,Neukölln
+10141301394,convenience,Spätkauf,Spandau
+10142874192,convenience,Furkan Market,Friedrichshain-Kreuzberg
+10159421696,convenience,"Tabakwaren, Zeitungen, Lotto",Friedrichshain-Kreuzberg
+10159681696,supermarket,NHI Global Food Market,Mitte
+10169580366,convenience,Kiezstore 44,Neukölln
+10171127868,convenience,Tegeler Späti,Reinickendorf
+10215601814,supermarket,Supermarkt Ali Baba,Treptow-Köpenick
+10241646110,convenience,Kiez Späti,Mitte
+10276611650,convenience,hutfabrik,Pankow
+10279617097,supermarket,Edeka,Mitte
+10282821109,supermarket,Bio Company,Tempelhof-Schöneberg
+10291361388,convenience,Yildiz market,Tempelhof-Schöneberg
+10291960053,convenience,Masala Market,Reinickendorf
+10292188833,convenience,Späti Festo,Pankow
+10308094647,supermarket,Asia Lebensmittel - Obst & Gemüse,Neukölln
+10311152256,convenience,Sweet's & Paper,Steglitz-Zehlendorf
+10540009034,convenience,Späti 61,Neukölln
+10559266027,convenience,Urban Mix Moabit,Mitte
+10562009263,supermarket,Netto Marken-Discount,Mitte
+10565788625,supermarket,Rewe,Spandau
+10595269898,convenience,Lotto Toto Kilic,Tempelhof-Schöneberg
+10595706365,convenience,Minimarkt,Pankow
+10603028959,convenience,Botan Shop,Pankow
+10604555729,convenience,I. Café @ Kiosk,Mitte
+10607485493,supermarket,REWE,Marzahn-Hellersdorf
+10656566373,convenience,Spati Shop,Tempelhof-Schöneberg
+10674188131,convenience,Tele Center,Mitte
+10680707413,convenience,Vital Spätkauf,Tempelhof-Schöneberg
+10685954216,convenience,Snackpoint,Pankow
+10688182967,convenience,Minimarkt 39,Pankow
+10693140814,convenience,treffpunkt,Friedrichshain-Kreuzberg
+10710895029,convenience,REWE To Go,Reinickendorf
+10719447727,convenience,Bazarche Hafez,Mitte
+10743721439,convenience,"Tabak, Getränke und Souvenirs",Mitte
+10748234853,convenience,Boximarkt,Friedrichshain-Kreuzberg
+10755840510,convenience,Barakat Supermarkt,Mitte
+10761677079,convenience,Spar Dich Satt,Spandau
+10770738600,convenience,Spätimo,Mitte
+10770790453,convenience,Kiez-Treff Späti,Pankow
+10791281758,convenience,,Pankow
+10804788435,convenience,Prinzen-Späti,Friedrichshain-Kreuzberg
+10815812084,convenience,Kiez Shop,Neukölln
+10873128906,supermarket,Rewe,Mitte
+10914516039,convenience,DAN Asia Markt,Steglitz-Zehlendorf
+10928623111,supermarket,Makka,Mitte
+10931265400,convenience,Diyar Späti,Spandau
+10956460956,convenience,Louis Späti,Marzahn-Hellersdorf
+10979158423,supermarket,Rewe,Charlottenburg-Wilmersdorf
+10979699637,supermarket,Nahkauf,Neukölln
+11011811034,convenience,,Neukölln
+11014773819,convenience,Yorma's,Mitte
+11027556740,supermarket,Rewe,Mitte
+11030379594,convenience,City Shop Kiosk,Charlottenburg-Wilmersdorf
+11050421035,supermarket,Kosher4all,Charlottenburg-Wilmersdorf
+11057524271,convenience,REWE To Go,Lichtenberg
+11063060337,supermarket,Aldi Nord,Pankow
+11063735898,supermarket,Netto Marken-Discount,Neukölln
+11078794332,supermarket,Bio Company,Mitte
+11084372226,convenience,Rosenback 23h Markt,Mitte
+11091254505,convenience,MYCONBINI,Mitte
+11108713287,convenience,Nubras Markt,Pankow
+11112405543,convenience,REWE To Go,Tempelhof-Schöneberg
+11114496851,supermarket,Sparfood Gutes Gern Günstig,Treptow-Köpenick
+11118514949,convenience,Lido Multishop,Mitte
+11123415219,convenience,Späti-Kiosk,Neukölln
+11124633975,convenience,The 25 Hours Store,Mitte
+11134671308,supermarket,Edeka,Charlottenburg-Wilmersdorf
+11153203140,convenience,REWE To Go,Charlottenburg-Wilmersdorf
+11166253805,convenience,Bamberger Späti,Charlottenburg-Wilmersdorf
+11175372756,convenience,,Mitte
+11182105036,convenience,Mellis Shop,Lichtenberg
+11189704381,convenience,Asia station,Friedrichshain-Kreuzberg
+11191196418,supermarket,EDEKA,Tempelhof-Schöneberg
+11194056380,supermarket,Lidl,Lichtenberg
+11194689281,convenience,Nightshop Spätkauf Schlesi,Friedrichshain-Kreuzberg
+11199678483,convenience,Zwischen Bier und Angel,Mitte
+11219298525,convenience,Kiez-Späti,Friedrichshain-Kreuzberg
+11225237887,convenience,Minimarkt Am Leo,Mitte
+11227904770,convenience,Yusuf´s Späti,Mitte
+11240723158,supermarket,REWE,Tempelhof-Schöneberg
+11245474874,convenience,E4,Pankow
+11255814627,supermarket,Penny,Tempelhof-Schöneberg
+11255892293,supermarket,EDEKA,Tempelhof-Schöneberg
+11256118796,supermarket,Edeka,Neukölln
+11256176197,supermarket,Rewe,Treptow-Köpenick
+11276107035,supermarket,Lidl,Steglitz-Zehlendorf
+11283116057,convenience,Madara Market BG,Reinickendorf
+11283643647,supermarket,Aldi Nord,Steglitz-Zehlendorf
+11283643648,supermarket,Bio Company,Steglitz-Zehlendorf
+11286579086,supermarket,Rewe,Steglitz-Zehlendorf
+11286579087,supermarket,Aldi Nord,Steglitz-Zehlendorf
+11293017164,convenience,Madame Hobrecht,Neukölln
+11294003462,supermarket,Lidl,Treptow-Köpenick
+11294056435,supermarket,Netto Marken-Discount,Treptow-Köpenick
+11306617628,convenience,,Friedrichshain-Kreuzberg
+11329887047,supermarket,Netto Marken-Discount,Marzahn-Hellersdorf
+11331558371,convenience,Kiez Kiosk,Neukölln
+11341365196,convenience,Spätkauf Tegel,Reinickendorf
+11341972269,supermarket,Asia24,Lichtenberg
+11373954350,convenience,Tojo-Spätkauf,Mitte
+11388056502,supermarket,Aldi Nord,Steglitz-Zehlendorf
+11403668127,supermarket,Addalat,Neukölln
+11403675916,supermarket,Almahaba,Neukölln
+11407518394,convenience,Deutschrap Späti,Charlottenburg-Wilmersdorf
+11429217966,convenience,Spätkauf,Treptow-Köpenick
+11433085574,convenience,Neon-Späti,Pankow
+11504226612,supermarket,Edeka,Friedrichshain-Kreuzberg
+11509564470,convenience,Olive Bäcker,Neukölln
+11521734194,supermarket,Storkower Shop,Lichtenberg
+11534658751,convenience,Cafe Sokratis,Mitte
+11540431552,convenience,Drinks Tobacco,Neukölln
+11556623387,supermarket,Lidl,Marzahn-Hellersdorf
+11559866697,convenience,Obst & Gemüse • Lebensmittel • Feinkost • Getränke • Weine • Tabakwaren...,Pankow
+11607865269,convenience,AlQuds,Friedrichshain-Kreuzberg
+11608052734,convenience,Japan Plaza,Mitte
+11609888307,supermarket,EDEKA,Tempelhof-Schöneberg
+11613447883,convenience,Airport Späti,Neukölln
+11613447902,convenience,Internetcafé 63,Neukölln
+11630963099,supermarket,Asia Might,Neukölln
+11648549442,convenience,fastshop,Neukölln
+11668419749,convenience,Bistro To Go,Friedrichshain-Kreuzberg
+11668609235,supermarket,Go Asia,Friedrichshain-Kreuzberg
+11676605480,supermarket,Lidl,Tempelhof-Schöneberg
+11693637697,convenience,Café & Internet,Treptow-Köpenick
+11717317819,convenience,City Shop am Friedrichstadtpalast,Mitte
+11750878683,supermarket,Alsaadeh Market,Tempelhof-Schöneberg
+11753805683,convenience,M.K Spätshop,Mitte
+11755121587,convenience,Boxi Stop,Friedrichshain-Kreuzberg
+11779106407,convenience,Späti am Bahnhof,Charlottenburg-Wilmersdorf
+11796133141,convenience,Spätshop 33,Mitte
+11816936442,supermarket,Supermarkt Al Qubitry,Steglitz-Zehlendorf
+11840842162,convenience,Razzia,Neukölln
+11924810849,convenience,Cult Späti,Mitte
+11948437821,convenience,Wilsnacker Shop,Mitte
+11957764246,convenience,Helin 2,Friedrichshain-Kreuzberg
+11957776775,convenience,D&N Späti,Friedrichshain-Kreuzberg
+11970625112,supermarket,EDEKA,Tempelhof-Schöneberg
+11970625117,supermarket,Lidl,Tempelhof-Schöneberg
+11986351451,convenience,Time Out,Pankow
+11990116897,convenience,90 Minutes,Neukölln
+12025710685,supermarket,Penny,Spandau
+12031624181,supermarket,Bio Company,Pankow
+12040633078,convenience,Mein Spätkauf,Friedrichshain-Kreuzberg
+12041286535,supermarket,Netto,Lichtenberg
+12043368755,convenience,Urban 176,Friedrichshain-Kreuzberg
+12110529973,supermarket,Exo Markt,Reinickendorf
+12110545886,supermarket,Hayal Supermarkt,Reinickendorf
+12118457728,convenience,etwas Spätkauf,Mitte
+12118950897,convenience,Drinks & More,Neukölln
+12119026501,convenience,Come to Späti,Neukölln
+12129102970,convenience,Multi Kulti Shop,Neukölln
+12133394673,convenience,Späti,Mitte
+12133528214,supermarket,Zora,Treptow-Köpenick
+12151246275,convenience,,Tempelhof-Schöneberg
+12153104210,convenience,Backshop Pinky [+ DHL Paketshop],Friedrichshain-Kreuzberg
+12160270078,convenience,Lebensmittel,Mitte
+12170890855,supermarket,Vinh-Loi,Tempelhof-Schöneberg
+12176945401,convenience,Spätkauf,Mitte
+12201930620,supermarket,Denns BioMarkt,Mitte
+12205080071,convenience,,Friedrichshain-Kreuzberg
+12205114191,convenience,REWE To Go,Reinickendorf
+12228035032,convenience,,Mitte
+12259425156,convenience,Eurogida Lichtenrade,Tempelhof-Schöneberg
+12269449425,convenience,Latenight Shop,Steglitz-Zehlendorf
+12278420702,convenience,Drink Shop,Treptow-Köpenick
+12298833010,convenience,Shell Shop,Tempelhof-Schöneberg
+12299947274,supermarket,Rewe,Friedrichshain-Kreuzberg
+12301084001,convenience,JET,Marzahn-Hellersdorf
+12307298106,convenience,Snack&Shop,Mitte
+12309529401,convenience,Spätkauf MiniMarkt,Pankow
+12323846407,convenience,Neptun Späti,Pankow
+12323881612,supermarket,deli am Markt,Pankow
+12346794774,supermarket,Schweden-Markt,Steglitz-Zehlendorf
+12363196100,convenience,Spätshop 49,Pankow
+12365128598,supermarket,Kleene Bio Company,Pankow
+12402075612,convenience,Spätkauf Zeit Raum Mensch,Neukölln
+12422902211,supermarket,ALDI Nord,Pankow
+12437309605,supermarket,Lidl,Charlottenburg-Wilmersdorf
+12475391575,convenience,Getränkeshop,Neukölln
+12475543329,supermarket,Galeria,Friedrichshain-Kreuzberg
+12484517625,convenience,The 25 Hours Store,Reinickendorf
+12496505659,convenience,,Neukölln
+12534305938,supermarket,Aldi Nord,Tempelhof-Schöneberg
+12568075035,supermarket,Edeka,Friedrichshain-Kreuzberg
+12588387837,convenience,TotalEnergies,Pankow
+12613599882,supermarket,Netto Marken-Discount,Lichtenberg
+12622698684,convenience,Drink Station,Friedrichshain-Kreuzberg
+12636047385,supermarket,Edeka,Neukölln
+12637232301,convenience,Kiosk & Späti,Pankow
+12676233501,convenience,Bunter Laden,Friedrichshain-Kreuzberg
+12691114993,convenience,Mian Market,Mitte
+12703360202,supermarket,Edeka,Charlottenburg-Wilmersdorf
+12710058330,convenience,Spätkauf,Neukölln
+12725939903,convenience,Zainab's Multishop Späti,Steglitz-Zehlendorf
+12741877924,convenience,L'Epicerie,Pankow
+12755367241,convenience,Späti 25,Pankow
+12766284044,convenience,Inka Markt,Pankow
+12791985512,convenience,Spätshop 19,Pankow
+12793386255,convenience,Confetti MiniMarket Spätkauf Späti,Lichtenberg
+12810202365,supermarket,Kaufland,Neukölln
+12811369493,supermarket,Berlin Market,Neukölln
+12817837925,convenience,ME Spätkauf,Charlottenburg-Wilmersdorf
+12829967540,convenience,Späti Gate1,Pankow
+12830935662,supermarket,Baraka Supermarkt,Mitte
+12842753390,convenience,Rosen Kiosk,Mitte
+12843181844,supermarket,Lidl,Friedrichshain-Kreuzberg
+12843851508,convenience,Berlinman,Friedrichshain-Kreuzberg
+12858786225,convenience,The Market,Mitte
+12886474804,supermarket,Grünschnabel Bio Frischemarkt,Tempelhof-Schöneberg
+12899077001,convenience,,Pankow
+12915931140,convenience,dies & das,Neukölln
+12917162101,supermarket,Edeka,Lichtenberg
+12917519453,convenience,,Lichtenberg
+12926298378,convenience,Asia Lebensmittel,Pankow
+12956133299,supermarket,Edeka,Mitte
+12956961185,supermarket,LEDO,Spandau
+12971328958,supermarket,BD,Friedrichshain-Kreuzberg
+13041168046,convenience,Kiezladen Cihê Me,Pankow
+13049908236,convenience,Hanguk Markt,Charlottenburg-Wilmersdorf
+13052413348,convenience,Çinar Mini Market,Friedrichshain-Kreuzberg
+13070345701,supermarket,Penny,Neukölln
+13072412301,supermarket,Denns BioMarkt,Charlottenburg-Wilmersdorf
+13076479521,convenience,City Shop,Charlottenburg-Wilmersdorf
+13093923737,convenience,Samill-Sangsa,Charlottenburg-Wilmersdorf
+13098814442,convenience,Canaan Shop,Lichtenberg
+13109351571,supermarket,Rewe,Treptow-Köpenick
+13114861708,convenience,Bangla Bazar,Lichtenberg
+13141866731,supermarket,Rewe,Charlottenburg-Wilmersdorf
+13148808097,convenience,Späti,Friedrichshain-Kreuzberg
+13154198701,supermarket,Lidl,Tempelhof-Schöneberg
+13203605001,convenience,momoga,Pankow
+13227720301,convenience,Zora,Pankow
+13263865159,convenience,REWE To Go,Pankow
+13289187110,convenience,Nice Price,Charlottenburg-Wilmersdorf
+13289688781,convenience,ZZ Balkan Shop Berlin,Tempelhof-Schöneberg
+13290329193,convenience,Spätkauf Rukis,Mitte
+13302705766,convenience,The Späti House,Friedrichshain-Kreuzberg
+13306120958,convenience,Bier & Wein International,Pankow
+13306244164,convenience,Minimarkt,Friedrichshain-Kreuzberg
+13315382015,convenience,Sabor Limeño,Friedrichshain-Kreuzberg
+13327937391,supermarket,India Go,Friedrichshain-Kreuzberg
+13336072227,supermarket,Rewe,Mitte
+13365845905,supermarket,Başkent,Friedrichshain-Kreuzberg
+13391072733,supermarket,Wolt market,Tempelhof-Schöneberg
+13420545819,convenience,Shell,Tempelhof-Schöneberg
+13481818310,supermarket,Aldi Nord,Marzahn-Hellersdorf
+13505977780,convenience,Späti Nightshop,Friedrichshain-Kreuzberg
+13508420315,convenience,Bellashop,Friedrichshain-Kreuzberg
+13511969933,convenience,Kiezshop Supermarkt,Mitte
+13587921011,supermarket,Supermarkt FamilienHaus بيت العائلة,Neukölln
+13606178972,convenience,Royal Späti,Charlottenburg-Wilmersdorf
+13625421540,convenience,Brunsi,Spandau
+13703019506,convenience,Asian Market Chau A Hang Long,Marzahn-Hellersdorf
+13722672097,convenience,Spätkauf,Treptow-Köpenick
+13725685870,convenience,Winsmarkt,Pankow
+13763209456,supermarket,Getränke Hoffmann,Friedrichshain-Kreuzberg
+13790814599,convenience,Späti Back Shop,Pankow
+13811034854,supermarket,Hello Asia,Lichtenberg
+13817263511,convenience,Spätshop,Charlottenburg-Wilmersdorf
+13826597801,convenience,Mama's Backshop & Minimarkt,Spandau
+13846624601,convenience,My Späti,Friedrichshain-Kreuzberg
+13857918270,supermarket,Rewe,Lichtenberg
+13860621395,convenience,Späti All In,Charlottenburg-Wilmersdorf
+13878776575,supermarket,Aldi Nord,Lichtenberg
+13898104629,convenience,Markt Am Weißen See,Pankow
+13920973510,convenience,Snack Stop Spätikauf,Mitte
+13929192552,convenience,LUDI Afroshop,Mitte
+13935505001,convenience,BASpätshop 94,Pankow
+13942535985,supermarket,24/7 shop,Friedrichshain-Kreuzberg
+10672229,supermarket,Edeka,Reinickendorf
+11622253,supermarket,Kaufland,Reinickendorf
+20139250,supermarket,CAP,Lichtenberg
+22495098,supermarket,Rewe,Steglitz-Zehlendorf
+22999351,supermarket,Lidl,Marzahn-Hellersdorf
+22999353,supermarket,Netto Marken-Discount,Marzahn-Hellersdorf
+23286115,supermarket,Edeka,Mitte
+23387054,supermarket,Netto Marken-Discount,Treptow-Köpenick
+23712938,supermarket,Kale Gida,Spandau
+23919020,supermarket,Netto Marken-Discount,Treptow-Köpenick
+23925125,supermarket,Aldi Nord,Treptow-Köpenick
+24035130,supermarket,Edeka,Friedrichshain-Kreuzberg
+24039152,supermarket,Lidl,Treptow-Köpenick
+24273543,supermarket,Aldi Nord,Friedrichshain-Kreuzberg
+24330700,supermarket,Lidl,Marzahn-Hellersdorf
+24621075,supermarket,Lidl,Mitte
+24641952,supermarket,EDEKA,Spandau
+24667135,supermarket,Norma,Reinickendorf
+24695144,supermarket,Lidl,Reinickendorf
+24710556,supermarket,Penny,Reinickendorf
+24740811,supermarket,Penny,Reinickendorf
+24754887,supermarket,Edeka,Reinickendorf
+24842073,supermarket,Netto Marken-Discount,Reinickendorf
+24856368,supermarket,Lidl,Marzahn-Hellersdorf
+24862235,supermarket,Lidl,Charlottenburg-Wilmersdorf
+24862236,supermarket,Edeka,Charlottenburg-Wilmersdorf
+24964657,supermarket,Netto Marken-Discount,Mitte
+25019837,supermarket,Netto Marken-Discount,Reinickendorf
+25020355,supermarket,Aldi Nord,Reinickendorf
+25040928,supermarket,Netto Marken-Discount,Treptow-Köpenick
+25041206,supermarket,Norma,Marzahn-Hellersdorf
+25110330,supermarket,Lidl,Spandau
+25593674,supermarket,Netto Marken-Discount,Tempelhof-Schöneberg
+25593749,supermarket,Lidl,Steglitz-Zehlendorf
+25613911,supermarket,Aldi Nord,Lichtenberg
+25649356,supermarket,Netto Marken-Discount,Friedrichshain-Kreuzberg
+25706921,supermarket,Kaufland,Pankow
+25779478,supermarket,Rewe,Mitte
+25815138,supermarket,Netto Marken-Discount,Pankow
+25832689,supermarket,Lidl,Pankow
+26222734,supermarket,Edeka,Friedrichshain-Kreuzberg
+26270483,supermarket,Lidl,Neukölln
+26284704,supermarket,Aldi Nord,Neukölln
+26284705,supermarket,Netto Marken-Discount,Neukölln
+26394795,supermarket,Aldi Nord,Spandau
+26395901,supermarket,EDEKA,Spandau
+26476469,supermarket,Aldi Nord,Tempelhof-Schöneberg
+26819746,supermarket,Lidl,Neukölln
+26995770,supermarket,Netto,Treptow-Köpenick
+27143151,supermarket,Lidl,Steglitz-Zehlendorf
+27160381,supermarket,Kaufland,Tempelhof-Schöneberg
+27162702,supermarket,Netto,Mitte
+27273456,supermarket,Doppelpack SB-Markt,Neukölln
+27481232,supermarket,Aldi Nord,Steglitz-Zehlendorf
+27481237,supermarket,Edeka,Steglitz-Zehlendorf
+27579008,supermarket,Penny,Tempelhof-Schöneberg
+27849630,supermarket,Lidl,Mitte
+28235301,supermarket,Aldi Nord,Friedrichshain-Kreuzberg
+28464064,supermarket,Lidl,Tempelhof-Schöneberg
+28464065,supermarket,Aldi Nord,Tempelhof-Schöneberg
+28536939,supermarket,Rewe,Marzahn-Hellersdorf
+28574922,supermarket,Netto Marken-Discount,Reinickendorf
+28593025,supermarket,Lidl,Reinickendorf
+28654835,supermarket,REWE,Marzahn-Hellersdorf
+28704816,supermarket,Kaufland,Mitte
+29005347,supermarket,Lidl,Reinickendorf
+29055745,supermarket,Netto Marken-Discount,Friedrichshain-Kreuzberg
+29386143,supermarket,Netto Marken-Discount,Mitte
+29405356,supermarket,Aldi Nord,Lichtenberg
+29485370,supermarket,CAP,Lichtenberg
+29491338,supermarket,EDEKA,Charlottenburg-Wilmersdorf
+29596356,supermarket,Rewe,Lichtenberg
+30285880,supermarket,Lidl,Pankow
+30799269,supermarket,Lidl,Treptow-Köpenick
+30885782,supermarket,Aldi Nord,Treptow-Köpenick
+30925586,supermarket,Lidl,Marzahn-Hellersdorf
+31363102,supermarket,Lidl,Steglitz-Zehlendorf
+31610903,supermarket,Aldi Nord,Lichtenberg
+31798400,supermarket,Aldi Nord,Pankow
+32293709,supermarket,Netto Marken-Discount,Spandau
+32843241,supermarket,Rewe,Treptow-Köpenick
+32843244,supermarket,Aldi Nord,Treptow-Köpenick
+33447830,supermarket,Lidl,Reinickendorf
+34387928,supermarket,Lidl,Lichtenberg
+34413848,supermarket,Netto Marken-Discount,Pankow
+34418406,supermarket,Rewe,Lichtenberg
+34900100,supermarket,Netto,Marzahn-Hellersdorf
+35085397,supermarket,Lidl,Neukölln
+35473250,supermarket,Lidl,Treptow-Köpenick
+35630906,supermarket,Netto Marken-Discount,Reinickendorf
+35630907,supermarket,Aldi Nord,Reinickendorf
+36056447,supermarket,REWE,Tempelhof-Schöneberg
+36056470,supermarket,Aldi Nord,Tempelhof-Schöneberg
+36336453,supermarket,Netto,Tempelhof-Schöneberg
+36796279,supermarket,Norma,Treptow-Köpenick
+36908960,supermarket,LPG BioMarkt,Friedrichshain-Kreuzberg
+36970326,supermarket,Aldi Nord,Marzahn-Hellersdorf
+37015127,supermarket,Aldi Nord,Neukölln
+37130613,supermarket,Netto,Pankow
+37179452,supermarket,Lidl,Tempelhof-Schöneberg
+37340843,supermarket,Aldi Nord,Pankow
+37371295,supermarket,Lidl,Spandau
+37414293,supermarket,Netto Marken-Discount,Charlottenburg-Wilmersdorf
+37448249,supermarket,Lidl,Treptow-Köpenick
+37461188,supermarket,Aldi Nord,Treptow-Köpenick
+37556442,supermarket,Aldi Nord,Treptow-Köpenick
+37756363,supermarket,Lidl,Charlottenburg-Wilmersdorf
+37835202,supermarket,Aldi Nord,Pankow
+37853306,supermarket,Inter Gida - İstanbul Supermarkt,Friedrichshain-Kreuzberg
+37901733,supermarket,NG-Markt,Tempelhof-Schöneberg
+38036484,supermarket,Lidl,Neukölln
+38422346,supermarket,Aldi Nord,Pankow
+38579443,supermarket,Penny,Pankow
+38704664,supermarket,Lidl,Tempelhof-Schöneberg
+38915511,supermarket,Aldi Nord,Treptow-Köpenick
+39144826,supermarket,Lidl,Neukölln
+39452274,supermarket,Netto Marken-Discount,Lichtenberg
+39761517,supermarket,Lidl,Treptow-Köpenick
+40071062,supermarket,Aldi Nord,Pankow
+40162790,supermarket,Aldi Nord,Treptow-Köpenick
+40795983,supermarket,Rewe,Neukölln
+40916785,supermarket,Kaufland,Reinickendorf
+40937999,supermarket,Edeka,Reinickendorf
+41108246,supermarket,Lidl,Steglitz-Zehlendorf
+41153702,supermarket,Netto Marken-Discount,Pankow
+41373823,supermarket,Netto Marken-Discount,Lichtenberg
+41432319,supermarket,Netto Marken-Discount,Reinickendorf
+41440942,supermarket,Lidl,Lichtenberg
+41968199,supermarket,Aldi Nord,Steglitz-Zehlendorf
+41968200,supermarket,Mitte Meer,Steglitz-Zehlendorf
+41968204,supermarket,Edeka,Steglitz-Zehlendorf
+42049737,supermarket,Edeka,Lichtenberg
+42143012,supermarket,Netto Marken-Discount,Pankow
+42272845,supermarket,Netto,Pankow
+42347083,supermarket,Edeka,Charlottenburg-Wilmersdorf
+42691875,supermarket,Lidl,Pankow
+42714146,supermarket,Netto,Spandau
+42975145,supermarket,Centro Italia,Charlottenburg-Wilmersdorf
+43082860,supermarket,Netto Marken-Discount,Neukölln
+43104342,supermarket,Lidl,Charlottenburg-Wilmersdorf
+43104445,supermarket,Netto Marken-Discount,Charlottenburg-Wilmersdorf
+43166951,supermarket,Lidl,Treptow-Köpenick
+43364093,supermarket,Edeka,Mitte
+43545435,supermarket,Lidl,Lichtenberg
+43684176,supermarket,Lidl,Tempelhof-Schöneberg
+43707310,supermarket,Rewe,Lichtenberg
+43844768,supermarket,Netto Marken-Discount,Steglitz-Zehlendorf
+43887860,supermarket,Edeka,Pankow
+43945102,supermarket,Lidl,Tempelhof-Schöneberg
+44006492,supermarket,Aldi Nord,Marzahn-Hellersdorf
+44026175,supermarket,Netto Marken-Discount,Marzahn-Hellersdorf
+44066210,supermarket,Aldi Nord,Marzahn-Hellersdorf
+44070264,supermarket,Edeka,Steglitz-Zehlendorf
+44070561,supermarket,Edeka,Pankow
+44167397,supermarket,Aldi Nord,Tempelhof-Schöneberg
+44213986,supermarket,Lidl,Marzahn-Hellersdorf
+44584469,supermarket,Lidl,Spandau
+45191369,supermarket,Aldi Nord,Steglitz-Zehlendorf
+45191379,supermarket,Penny,Steglitz-Zehlendorf
+46431050,supermarket,Edeka,Steglitz-Zehlendorf
+46549327,supermarket,Kaufland,Steglitz-Zehlendorf
+46751662,supermarket,Penny,Treptow-Köpenick
+46751695,supermarket,Rewe,Treptow-Köpenick
+46751706,supermarket,Netto Marken-Discount,Treptow-Köpenick
+47127804,supermarket,Netto Marken-Discount,Lichtenberg
+48202910,supermarket,Aldi Nord,Marzahn-Hellersdorf
+48406938,supermarket,Netto Marken-Discount,Marzahn-Hellersdorf
+48477266,supermarket,Lidl,Spandau
+48527632,supermarket,Lidl,Neukölln
+48682943,convenience,SB Tank,Tempelhof-Schöneberg
+48801591,supermarket,Lidl,Neukölln
+48826884,supermarket,Alnatura,Steglitz-Zehlendorf
+48926011,supermarket,Rewe,Tempelhof-Schöneberg
+48957839,supermarket,Kaufland,Neukölln
+49133355,supermarket,Aldi Nord,Neukölln
+49162841,convenience,TopTank,Tempelhof-Schöneberg
+49576668,supermarket,Lidl,Charlottenburg-Wilmersdorf
+50055617,supermarket,Lidl,Steglitz-Zehlendorf
+50065133,supermarket,Penny,Steglitz-Zehlendorf
+50242456,supermarket,Edeka,Charlottenburg-Wilmersdorf
+50556814,supermarket,Aldi Nord,Tempelhof-Schöneberg
+51039585,supermarket,Lidl,Pankow
+51096823,supermarket,NORMA,Treptow-Köpenick
+51096824,supermarket,Netto Marken-Discount,Treptow-Köpenick
+51106681,supermarket,Netto Marken-Discount,Neukölln
+51202337,supermarket,Edeka,Pankow
+51215018,supermarket,Lidl,Tempelhof-Schöneberg
+51297472,supermarket,Netto Marken-Discount,Marzahn-Hellersdorf
+51480205,supermarket,Lüske,Steglitz-Zehlendorf
+52000306,supermarket,Edeka,Charlottenburg-Wilmersdorf
+52092588,supermarket,Edeka,Mitte
+52298099,supermarket,Penny,Pankow
+52523028,supermarket,Aldi Nord,Pankow
+52523104,supermarket,Rewe,Pankow
+52523267,supermarket,Lidl,Pankow
+53190801,supermarket,Netto Marken-Discount,Mitte
+53528943,supermarket,Aldi Nord,Charlottenburg-Wilmersdorf
+53542190,supermarket,Penny,Mitte
+54633647,supermarket,Netto,Treptow-Köpenick
+54781806,supermarket,Lidl,Steglitz-Zehlendorf
+56252332,supermarket,Rewe,Reinickendorf
+57673236,supermarket,Netto,Reinickendorf
+57796015,supermarket,Netto Marken-Discount,Spandau
+57953148,supermarket,Netto Marken-Discount,Pankow
+58436378,supermarket,Aldi Nord,Charlottenburg-Wilmersdorf
+59314071,supermarket,ALDI Nord,Reinickendorf
+60115130,supermarket,Lidl,Tempelhof-Schöneberg
+60219329,supermarket,Netto Marken-Discount,Spandau
+60361091,supermarket,Netto,Treptow-Köpenick
+60361094,supermarket,Netto,Treptow-Köpenick
+60699557,supermarket,Lidl,Reinickendorf
+60700982,supermarket,Bio Company,Reinickendorf
+60774885,supermarket,Penny,Reinickendorf
+60840093,supermarket,Aldi Nord,Pankow
+60840550,supermarket,Edeka,Pankow
+61030874,supermarket,Lidl,Tempelhof-Schöneberg
+61907900,supermarket,Netto Marken-Discount,Treptow-Köpenick
+64359028,supermarket,Lidl,Marzahn-Hellersdorf
+64400029,supermarket,Penny,Tempelhof-Schöneberg
+64447310,supermarket,Netto,Lichtenberg
+69607716,supermarket,Rewe,Treptow-Köpenick
+69923100,supermarket,Aldi Nord,Treptow-Köpenick
+70916899,supermarket,Netto,Treptow-Köpenick
+71283930,supermarket,Aldi Nord,Spandau
+71536020,supermarket,Netto,Pankow
+72843208,supermarket,EDEKA,Tempelhof-Schöneberg
+74121520,supermarket,Netto Marken-Discount,Reinickendorf
+75066220,supermarket,Edeka,Pankow
+76233392,supermarket,Netto,Reinickendorf
+77391123,supermarket,Edeka,Neukölln
+78344538,supermarket,Nahkauf,Steglitz-Zehlendorf
+78622251,supermarket,Edeka,Steglitz-Zehlendorf
+79308490,supermarket,Penny,Reinickendorf
+79537854,supermarket,Aldi Nord,Reinickendorf
+80345507,supermarket,Edeka,Steglitz-Zehlendorf
+80999013,supermarket,Edeka,Marzahn-Hellersdorf
+81096587,supermarket,Aldi Nord,Treptow-Köpenick
+81414463,supermarket,NP,Neukölln
+84404796,supermarket,Edeka,Lichtenberg
+86121011,supermarket,Kaufland,Steglitz-Zehlendorf
+88379447,supermarket,Lidl,Steglitz-Zehlendorf
+88524861,supermarket,EDEKA,Tempelhof-Schöneberg
+88720722,supermarket,Rewe,Pankow
+88975566,supermarket,Alnatura,Reinickendorf
+89156165,supermarket,Netto Marken-Discount,Marzahn-Hellersdorf
+89427326,convenience,Aral,Neukölln
+89665583,supermarket,Penny,Spandau
+92458845,supermarket,Mix Markt,Marzahn-Hellersdorf
+93363425,supermarket,Aldi Nord,Marzahn-Hellersdorf
+93729107,supermarket,Netto Marken-Discount,Friedrichshain-Kreuzberg
+93903206,supermarket,EDEKA,Steglitz-Zehlendorf
+93950515,supermarket,Bio Company,Charlottenburg-Wilmersdorf
+94646614,supermarket,Penny,Marzahn-Hellersdorf
+94818607,supermarket,NORMA,Marzahn-Hellersdorf
+94818608,supermarket,Lidl,Marzahn-Hellersdorf
+95789544,supermarket,Edeka,Steglitz-Zehlendorf
+96837216,supermarket,HIT,Charlottenburg-Wilmersdorf
+97242974,supermarket,Aldi Nord,Tempelhof-Schöneberg
+97504077,supermarket,Netto Marken-Discount,Spandau
+97575739,supermarket,Penny,Spandau
+97836583,supermarket,Netto Marken-Discount,Spandau
+100574668,supermarket,Lidl,Mitte
+101184451,supermarket,Aldi Nord,Neukölln
+102532388,supermarket,Netto,Pankow
+103362065,convenience,REWE To Go,Charlottenburg-Wilmersdorf
+104781628,supermarket,Penny,Mitte
+104842459,supermarket,Lidl,Neukölln
+105155009,convenience,star,Spandau
+105805611,supermarket,Lidl,Mitte
+106404741,convenience,sun,Spandau
+108792199,supermarket,Norma,Treptow-Köpenick
+109137984,supermarket,Norma,Pankow
+109768062,supermarket,Aldi Nord,Lichtenberg
+110471550,supermarket,Netto Marken-Discount,Neukölln
+111253359,supermarket,,Treptow-Köpenick
+112692006,supermarket,Lidl,Pankow
+113373792,supermarket,REWE,Reinickendorf
+113476914,convenience,Mini Markt,Lichtenberg
+113775360,supermarket,Kaufland,Lichtenberg
+116536449,supermarket,Rewe,Treptow-Köpenick
+116676560,supermarket,Lidl,Tempelhof-Schöneberg
+117162664,supermarket,Eurogida,Mitte
+117162669,supermarket,Bio Company,Mitte
+117162764,supermarket,Bolu,Mitte
+118336911,supermarket,EDEKA,Steglitz-Zehlendorf
+118354754,supermarket,Bio Company,Steglitz-Zehlendorf
+118557993,supermarket,Edeka,Reinickendorf
+119046544,supermarket,Netto Marken-Discount,Lichtenberg
+119129004,supermarket,Netto Marken-Discount,Treptow-Köpenick
+119688007,supermarket,Aldi Nord,Marzahn-Hellersdorf
+120314906,supermarket,Netto Marken-Discount,Tempelhof-Schöneberg
+120365221,supermarket,Netto Marken-Discount,Marzahn-Hellersdorf
+121591865,supermarket,Lidl,Marzahn-Hellersdorf
+121660188,supermarket,Nahkauf,Reinickendorf
+122548638,supermarket,Nahkauf,Spandau
+123399102,supermarket,Netto Marken-Discount,Neukölln
+125363317,supermarket,Alnatura,Steglitz-Zehlendorf
+125437095,supermarket,Aldi Nord,Lichtenberg
+125550017,supermarket,Penny,Spandau
+126252601,supermarket,Edeka,Neukölln
+127553509,supermarket,Netto,Pankow
+128777121,supermarket,Netto Marken-Discount,Spandau
+133358624,supermarket,Edeka,Lichtenberg
+133729908,supermarket,Baraka Supermarkt,Tempelhof-Schöneberg
+135438002,supermarket,Rewe,Lichtenberg
+135789956,supermarket,REWE,Steglitz-Zehlendorf
+140002634,supermarket,Netto Marken-Discount,Pankow
+140006424,supermarket,Lidl,Marzahn-Hellersdorf
+140518379,supermarket,Penny,Lichtenberg
+140687841,supermarket,Rewe,Tempelhof-Schöneberg
+141573844,supermarket,Lidl,Pankow
+142947685,supermarket,Aldi Nord,Mitte
+143705155,supermarket,Netto Marken-Discount,Treptow-Köpenick
+144574078,supermarket,Denns BioMarkt,Reinickendorf
+146694658,supermarket,Lidl,Tempelhof-Schöneberg
+146979096,supermarket,Netto Marken-Discount,Pankow
+147432145,supermarket,Netto Marken-Discount,Mitte
+148010658,supermarket,Norma,Marzahn-Hellersdorf
+150591180,supermarket,Lidl,Pankow
+151876415,supermarket,Edeka,Neukölln
+151984019,convenience,Alkis Supermarkt,Neukölln
+152708912,supermarket,Netto Marken-Discount,Treptow-Köpenick
+152892267,supermarket,Penny,Treptow-Köpenick
+152892469,supermarket,EDEKA,Treptow-Köpenick
+153010814,supermarket,Penny,Marzahn-Hellersdorf
+153709348,supermarket,Denns BioMarkt,Friedrichshain-Kreuzberg
+156580741,supermarket,Aldi Nord,Pankow
+156580746,supermarket,Lidl,Lichtenberg
+157658317,convenience,Minimarkt,Charlottenburg-Wilmersdorf
+158419820,supermarket,Lidl,Lichtenberg
+158541685,supermarket,Netto,Treptow-Köpenick
+162475159,supermarket,Edeka,Treptow-Köpenick
+163217008,supermarket,Penny,Treptow-Köpenick
+163236463,supermarket,Netto,Lichtenberg
+165863238,supermarket,Edeka,Treptow-Köpenick
+170174772,supermarket,Lidl,Tempelhof-Schöneberg
+170745163,supermarket,Edeka,Charlottenburg-Wilmersdorf
+171490078,supermarket,Rewe,Charlottenburg-Wilmersdorf
+172497778,supermarket,REWE,Charlottenburg-Wilmersdorf
+174657410,supermarket,Lidl,Treptow-Köpenick
+175152841,supermarket,Edeka,Tempelhof-Schöneberg
+175189673,supermarket,Lidl,Pankow
+175772745,supermarket,Netto,Marzahn-Hellersdorf
+175804748,supermarket,EDEKA,Steglitz-Zehlendorf
+176463023,supermarket,Netto Marken-Discount,Marzahn-Hellersdorf
+177431907,supermarket,Netto,Marzahn-Hellersdorf
+177432266,supermarket,Netto Marken-Discount,Marzahn-Hellersdorf
+177434352,supermarket,Netto Marken-Discount,Marzahn-Hellersdorf
+182868510,supermarket,Netto,Lichtenberg
+186890079,supermarket,Aldi Nord,Marzahn-Hellersdorf
+186916207,supermarket,Penny,Neukölln
+188509500,convenience,Spätkauf Troja,Neukölln
+190972010,supermarket,Netto,Marzahn-Hellersdorf
+191988073,supermarket,EDEKA,Treptow-Köpenick
+192647261,supermarket,Edeka,Steglitz-Zehlendorf
+192889140,supermarket,Nahkauf,Steglitz-Zehlendorf
+195327025,supermarket,Lidl,Marzahn-Hellersdorf
+197147339,supermarket,REWE,Marzahn-Hellersdorf
+199270593,supermarket,Aldi Nord,Tempelhof-Schöneberg
+203535232,supermarket,Norma,Marzahn-Hellersdorf
+203942802,supermarket,Netto,Treptow-Köpenick
+204947911,supermarket,Aldi Nord,Pankow
+208512293,supermarket,Denns BioMarkt,Steglitz-Zehlendorf
+208670686,supermarket,Netto Marken-Discount,Marzahn-Hellersdorf
+210882562,supermarket,Galata Market,Neukölln
+211215505,supermarket,Penny,Neukölln
+215525149,supermarket,Netto Marken-Discount,Tempelhof-Schöneberg
+215614827,supermarket,REWE,Pankow
+216270709,supermarket,Netto Marken-Discount,Spandau
+219903160,supermarket,Aldi Nord,Neukölln
+220777869,supermarket,Netto,Marzahn-Hellersdorf
+220943171,supermarket,Lidl,Marzahn-Hellersdorf
+221108018,supermarket,Aldi Nord,Steglitz-Zehlendorf
+223541745,supermarket,REWE,Treptow-Köpenick
+225886103,supermarket,Aldi Nord,Reinickendorf
+228832985,supermarket,kaufnah,Neukölln
+228959951,supermarket,Denns BioMarkt,Neukölln
+232307853,convenience,Russia,Tempelhof-Schöneberg
+233953910,convenience,Aral,Marzahn-Hellersdorf
+236541326,supermarket,Lidl,Neukölln
+236678988,supermarket,Kaufland,Spandau
+238749885,supermarket,Aldi Nord,Lichtenberg
+244415692,supermarket,NORMA,Pankow
+244871845,supermarket,Netto Marken-Discount,Pankow
+245162985,supermarket,Aldi Nord,Marzahn-Hellersdorf
+245763351,supermarket,Lidl,Marzahn-Hellersdorf
+254302022,supermarket,Netto Marken-Discount,Marzahn-Hellersdorf
+254312457,supermarket,EDEKA,Marzahn-Hellersdorf
+255050763,supermarket,Aldi Nord,Marzahn-Hellersdorf
+256295628,supermarket,Aldi Nord,Tempelhof-Schöneberg
+258350531,supermarket,Netto Marken-Discount,Pankow
+262838683,supermarket,Netto Marken-Discount,Treptow-Köpenick
+263797268,supermarket,Netto Marken-Discount,Neukölln
+264254885,supermarket,Penny,Reinickendorf
+268085841,supermarket,Netto Marken-Discount,Lichtenberg
+277921826,supermarket,Netto,Tempelhof-Schöneberg
+281982068,supermarket,EDEKA,Spandau
+282430511,supermarket,ALDI Nord,Reinickendorf
+285188123,supermarket,Rewe,Lichtenberg
+286535950,supermarket,Nahkauf,Spandau
+289314862,supermarket,Mini Markt,Pankow
+291748262,supermarket,Aldi Nord,Reinickendorf
+293339236,supermarket,Lidl,Spandau
+294327881,supermarket,Netto Marken-Discount,Marzahn-Hellersdorf
+295577478,supermarket,Kaufland,Tempelhof-Schöneberg
+297330174,supermarket,Netto Marken-Discount,Spandau
+301579622,supermarket,Aldi Nord,Spandau
+302880501,supermarket,Lidl,Reinickendorf
+305635147,convenience,Shell Shop,Mitte
+307024605,supermarket,ALDI Nord,Pankow
+307024714,supermarket,REWE,Pankow
+310484376,supermarket,...nah und gut,Tempelhof-Schöneberg
+311233487,supermarket,Aldi Nord,Mitte
+312103058,supermarket,Penny,Lichtenberg
+313112121,supermarket,Edeka,Reinickendorf
+315148184,convenience,Spätkauf Asia-Supermarkt,Spandau
+316724842,supermarket,Norma,Pankow
+328408589,supermarket,Aldi Nord,Spandau
+335244074,supermarket,Aldi Nord,Friedrichshain-Kreuzberg
+335576636,supermarket,Edeka,Mitte
+351530533,supermarket,Edeka,Marzahn-Hellersdorf
+356211539,supermarket,Aldi Nord,Spandau
+366377313,supermarket,Aldi Nord,Reinickendorf
+367780452,supermarket,Edeka,Spandau
+374498796,supermarket,Aldi Nord,Lichtenberg
+374498797,supermarket,Rewe,Lichtenberg
+378950559,supermarket,Rewe,Pankow
+379871322,supermarket,Netto Marken-Discount,Tempelhof-Schöneberg
+380393956,supermarket,Netto Marken-Discount,Lichtenberg
+381240724,supermarket,EDEKA,Tempelhof-Schöneberg
+381418960,supermarket,Rewe,Friedrichshain-Kreuzberg
+393600967,supermarket,Aldi Nord,Reinickendorf
+396775553,convenience,Bioladen in der Waldschänke,Treptow-Köpenick
+401040578,supermarket,Penny,Friedrichshain-Kreuzberg
+402792868,supermarket,Denns BioMarkt,Mitte
+407270362,supermarket,Rewe,Mitte
+407684446,supermarket,Rewe To Go,Mitte
+410646531,supermarket,Penny,Treptow-Köpenick
+417082761,supermarket,Denns BioMarkt,Lichtenberg
+418365157,supermarket,Netto Marken-Discount,Marzahn-Hellersdorf
+425526915,supermarket,Asia Markt,Spandau
+426552986,convenience,KompaktKauf,Spandau
+429271491,convenience,Spar,Mitte
+430955090,convenience,avec,Lichtenberg
+430955092,supermarket,Edeka,Lichtenberg
+430955098,convenience,avec,Lichtenberg
+440321017,convenience,Россия,Charlottenburg-Wilmersdorf
+447249452,supermarket,Penny,Marzahn-Hellersdorf
+458821474,supermarket,Penny,Marzahn-Hellersdorf
+468078506,supermarket,Netto,Pankow
+468164606,supermarket,Edeka,Spandau
+468581450,supermarket,Netto Marken-Discount,Pankow
+474904447,supermarket,Lidl,Reinickendorf
+489210954,supermarket,Bio Company,Friedrichshain-Kreuzberg
+489960939,supermarket,Aldi Nord,Neukölln
+494497710,supermarket,Kaufland,Pankow
+497421468,supermarket,Edeka,Treptow-Köpenick
+498728893,supermarket,Rewe,Pankow
+503037495,convenience,Spar,Mitte
+503066257,supermarket,Edeka,Reinickendorf
+519382723,supermarket,Norma,Pankow
+540735035,convenience,Späti,Marzahn-Hellersdorf
+546395156,supermarket,Aldi Nord,Marzahn-Hellersdorf
+550675518,supermarket,EDEKA,Treptow-Köpenick
+559177111,supermarket,Rewe,Neukölln
+589071889,supermarket,Netto Marken-Discount,Treptow-Köpenick
+622336466,supermarket,Penny,Spandau
+632996948,supermarket,Kaufland,Spandau
+634957895,supermarket,Lidl,Pankow
+645180362,supermarket,Rewe,Reinickendorf
+704176333,supermarket,REWE,Marzahn-Hellersdorf
+704285655,supermarket,EDEKA,Marzahn-Hellersdorf
+715180327,supermarket,Kaufland,Spandau
+725159876,supermarket,Aldi Nord,Spandau
+729012945,supermarket,Aldi Nord,Steglitz-Zehlendorf
+739645090,supermarket,Rewe,Friedrichshain-Kreuzberg
+762929302,supermarket,Penny,Pankow
+777731718,supermarket,Penny,Neukölln
+788035932,supermarket,Aldi Nord,Treptow-Köpenick
+824613716,supermarket,Lidl,Marzahn-Hellersdorf
+835833080,supermarket,REWE,Marzahn-Hellersdorf
+874269152,supermarket,Rewe,Lichtenberg
+932153078,convenience,REWE To Go,Friedrichshain-Kreuzberg
+1006114380,supermarket,REWE,Marzahn-Hellersdorf
+1013024510,supermarket,Lidl,Marzahn-Hellersdorf
+1023950705,supermarket,Rewe,Friedrichshain-Kreuzberg
+1028647296,supermarket,Alnatura,Steglitz-Zehlendorf
+1029360936,supermarket,Aldi Nord,Spandau
+1047617432,supermarket,Denns BioMarkt,Charlottenburg-Wilmersdorf
+1081349086,supermarket,Lidl,Friedrichshain-Kreuzberg
+1095633083,supermarket,Lidl,Reinickendorf
+1146458203,supermarket,Edeka,Treptow-Köpenick
+1153286932,supermarket,Edeka,Steglitz-Zehlendorf
+1204762785,supermarket,Edeka,Mitte
+1266882969,supermarket,Rewe,Mitte
+1269094021,supermarket,Aldi Nord,Treptow-Köpenick
+1277627034,supermarket,EDEKA,Treptow-Köpenick
+1383355221,supermarket,Lidl,Neukölln
+1410376784,supermarket,Kaufland,Mitte
+1413026953,supermarket,LPG BioMarkt,Mitte
+1429504461,supermarket,LEDO,Tempelhof-Schöneberg
+1436349375,supermarket,Rewe,Spandau
+1466278855,supermarket,Aldi Nord,Marzahn-Hellersdorf
+1466278857,supermarket,Rewe,Marzahn-Hellersdorf
+1485100320,supermarket,Lidl,Spandau
+1518058733,supermarket,Rewe,Steglitz-Zehlendorf
+1530016350,supermarket,Aldi Nord,Mitte

@@ -1,0 +1,16 @@
+# GHSL rasters are too large for the repo — download them separately (see README)
+*.tif
+GHS_*/
+
+# DuckDB database and Tableau extracts
+*.duckdb
+*.hyper
+*.twb
+*.twbx
+
+# Python / Jupyter
+__pycache__/
+.ipynb_checkpoints/
+
+# macOS
+.DS_Store

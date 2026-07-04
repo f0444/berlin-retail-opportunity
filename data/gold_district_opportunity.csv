@@ -1,0 +1,13 @@
+district,pop_2025,pop_growth_pct,built_growth_pct,shops_total,shops_per_1000,opportunity_score,rank
+Spandau,259318,7.39,3.75,108,0.42,0.973,1
+Treptow-Köpenick,326688,7.22,3.85,149,0.46,0.949,2
+Reinickendorf,270931,7.48,3.39,120,0.44,0.947,3
+Steglitz-Zehlendorf,338977,7.24,3.2,130,0.38,0.914,4
+Marzahn-Hellersdorf,279995,6.86,3.23,110,0.39,0.865,5
+Pankow,405337,5.95,2.57,305,0.75,0.607,6
+Charlottenburg-Wilmersdorf,315643,5.72,1.97,220,0.7,0.539,7
+Lichtenberg,237260,5.54,1.59,139,0.59,0.509,8
+Tempelhof-Schöneberg,359650,5.18,1.25,218,0.61,0.43,9
+Neukölln,311241,5.26,1.32,241,0.77,0.406,10
+Mitte,320287,4.79,0.7,387,1.21,0.189,11
+Friedrichshain-Kreuzberg,203556,4.36,0.35,335,1.65,0.0,12
